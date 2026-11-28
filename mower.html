@@ -128,8 +128,8 @@
     <h2>How it's built</h2>
     <p>Everything runs on free plans, with costs flagged before anything is added. The app is a single HTML file of plain JavaScript with no build step, which keeps it fast to change and easy to reason about.</p>
     <div class="case-grid">
-      <p class="case-label">Claude</p>
-      <div class="case-body"><p>Product partner for the data model, design directions and code: prototyping, writing and committing the app, and testing each change against sample data before it shipped.</p></div>
+      <p class="case-label">AI-assisted development</p>
+      <div class="case-body"><p>Claude supported the original prototype, design and implementation. ChatGPT supports the ongoing product planning, repository review and development workflow.</p></div>
 
       <p class="case-label">Data model</p>
       <div class="case-body"><p>Mowers, parts and expenses live as JSON documents in one Supabase Postgres table, keyed by collection, behind a small data layer of my own. New fields ship without database migrations, and realtime subscriptions keep two phones in sync.</p></div>
@@ -141,7 +141,7 @@
       <div class="case-body"><p>Google sign-in through Supabase Auth: one tap, no new password. If the signal drops at the shed, the app retries instead of signing him out.</p></div>
 
       <p class="case-label">Photos</p>
-      <div class="case-body"><p>Each photo is stored once, untouched. The crop he sets is saved as numbers, aspect ratio and position, and applied on screen, so re-cropping is free and the original is never altered. With no photo, the model number takes its place.</p></div>
+      <div class="case-body"><p>Photos are displayed with adjustable cropping so the user can frame them without having to retake them. With no photo, the model number takes its place.</p></div>
 
       <p class="case-label">The share card</p>
       <div class="case-body"><p>Drawn in code on a 1080 by 1350 canvas from the mower's own data, then handed to the phone's share sheet with the Web Share API, with a download as the fallback.</p></div>
@@ -150,7 +150,7 @@
       <div class="case-body"><p>The demo is the real app with its database layer swapped for an in-memory one, seeded with 11 sample mowers. It can never touch real data, and every feature I ship appears in it automatically.</p></div>
 
       <p class="case-label">Backups and export</p>
-      <div class="case-body"><p>Every night a Google Apps Script calls a secret-protected database function and writes the whole ledger into Summary, Mowers, Inventory and Expenses tabs in a Google Sheet. The nightly call also keeps the free database active through the off-season. Anyone can download their data as CSV.</p></div>
+      <div class="case-body"><p>The app supports CSV export so users can retain a copy of their records. A Google Sheets backup was also developed as part of the original build.</p></div>
 
       <p class="case-label">Testing</p>
       <div class="case-body"><p>Each change runs in a headless browser with Playwright against a fake backend and the demo: clicking through the flows, checking for errors and screenshotting every screen before it goes live.</p></div>
@@ -195,11 +195,8 @@
       <div class="case-body"><p>With one mower, it won every record by default. Records now wait for a few flips, and "steal of a deal" became the best sale-to-purchase multiple rather than the cheapest buy.</p></div>
     </div>
 
-    <h2>What's next</h2>
-    <ul class="perspective">
-      <li><strong>Before and after:</strong> a second photo and a one-line story for each mower.</li>
-      <li><strong>Room for more flippers:</strong> a private ledger per person, with shared parts tagged by type.</li>
-    </ul>
+    <h2>From prototype to production</h2>
+    <p>As the product matured, I moved beyond the original prototype to a version-controlled development workflow. I use separate spaces for proprietary product strategy and technical implementation, with an emphasis on maintainability, controlled releases and continuity across AI tools. The app is in private use while I prepare for a wider release.</p>
 
     <p class="textlinks"><a href="https://mower-ledger.vercel.app/demo" target="_blank" rel="noopener">Try the demo</a><a href="https://mower-ledger.vercel.app" target="_blank" rel="noopener">Open the live app (private, sign-in required)</a></p>
 
