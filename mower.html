@@ -150,7 +150,7 @@
       <div class="case-body"><p>The demo is the real app with its database layer swapped for an in-memory one, seeded with 11 sample mowers. It can never touch real data, and every feature I ship appears in it automatically.</p></div>
 
       <p class="case-label">Backups and export</p>
-      <div class="case-body"><p>The app supports CSV export so users can retain a copy of their records. A Google Sheets backup was also developed as part of the original build.</p></div>
+      <div class="case-body"><p>Users can download a CSV backup of their records at any time. Backups are optional and initiated by the user, rather than scheduled automatically.</p></div>
 
       <p class="case-label">Testing</p>
       <div class="case-body"><p>Each change runs in a headless browser with Playwright against a fake backend and the demo: clicking through the flows, checking for errors and screenshotting every screen before it goes live.</p></div>
