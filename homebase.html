@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Julia Weikel | home base</title>
+<meta name="description" content="A personal dashboard for the routines I'd rather not leave to memory: walking, skincare, hair and chores, rebuilt from a spreadsheet into one grid you read at a glance.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Julia Weikel | home base">
+<meta property="og:description" content="A personal dashboard for the routines I'd rather not leave to memory: walking, skincare, hair and chores, rebuilt from a spreadsheet into one grid you read at a glance.">
+<meta property="og:url" content="https://juliaweikel.fyi/homebase.html">
+<link rel="stylesheet" href="style.css?v=20261126b">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div>
+      <div class="portrait">
+        <img src="portrait.jpg" alt="Julia Weikel">
+      </div>
+      <a href="index.html" class="brandmark">Julia Weikel
+        <span class="role">Marketing systems, brand &amp; partner strategy</span>
+      </a>
+      <nav class="pagenav">
+      <a href="index.html">home</a>
+      <a href="strategy.html">strategy</a>
+      <a href="brand.html">brand</a>
+      <a href="content.html">content</a>
+      <a href="ai-systems.html">ai systems</a>
+      <a href="workflows.html">agentic workflows</a>
+      <span class="nav-group">self-initiated</span>
+      <a href="mower.html">mower ledger</a>
+      <a href="homebase.html" class="active">home base</a>
+      <a href="civics.html">civics app</a>
+      </nav>
+    </div>
+    <div class="sidebar-foot">
+      Seattle, WA<br>
+      <a href="https://www.linkedin.com/in/juliaweikel/">linkedin.com/in/juliaweikel</a>
+    </div>
+  </aside>
+  <main>
+    <div class="mobile-nav">
+    <a href="index.html">home</a>
+    <a href="strategy.html">strategy</a>
+    <a href="brand.html">brand</a>
+    <a href="content.html">content</a>
+    <a href="ai-systems.html">ai systems</a>
+    <a href="workflows.html">agentic workflows</a>
+    <span class="nav-group">self-initiated</span>
+    <a href="mower.html">mower ledger</a>
+    <a href="homebase.html" class="active">home base</a>
+    <a href="civics.html">civics app</a>
+    </div>
+
+    <p class="eyebrow">Personal build · In daily use</p>
+    <h1>A home for the routines I'd rather not leave to memory.</h1>
+    <p class="lede">I keep a lot of routines: walking on a pad at my desk, skincare actives, peptides, a skin device, hair care, and the chores that come round every week or two. For two years the record of all of it lived in a spreadsheet, a notes app and my head. Home Base pulls it into one place I can read at a glance and log in a tap.</p>
+    <p>I believe small details are worth the work. The things I use every day should be useful and well made, the way a good leather bag or a proper pill box is. My tracking spreadsheet was neither, so I rebuilt it as something I'd actually want to open.</p>
+
+    <p class="textlinks"><a href="https://home-base-seven-ruddy.vercel.app/demo" target="_blank" rel="noopener">Try the demo, with a sample year</a></p>
+
+    <div class="shots">
+      <figure><img src="img/homebase-health.jpg?v=1" alt="The Today screen on a Saturday morning: a small Home Base masthead, then a large headline, Home day. Today, Room refresh and Photos in pink chips, and tomorrow, NOOD then hair. Below, Steps 6,240 and Exercise 52 min from Health, a calendar line, a Movement card, and the grid of routines across two weeks." loading="lazy"><figcaption>Morning: what kind of day it is</figcaption></figure>
+      <figure><img src="img/homebase-tonight.jpg?v=3" alt="The same screen after 6pm, now black: the headline reads Tonight. Two rows, Room refresh and Phone photo cleanup, each with Log, then Tomorrow: NOOD then hair, a calendar line, Book club at 7:30pm, and the grid underneath in white and dark grey." loading="lazy"><figcaption>Evening: only what's left tonight</figcaption></figure>
+      <figure><img src="img/homebase-cover.jpg?v=2" alt="The Year tab: a pink weekly cover headed This week, No. 47, with a Victorian black cat cameo and the line A gentle week. Qi gong five mornings. Three walks on the pad. One lift crossed off. Stats underneath: 4.6 miles, 3 walks, 5 of 7 qi gong, 1 lift. Below, November poster, No. 11, The year in miles, a ring of monthly wedges totalling 257 miles." loading="lazy"><figcaption>Each week gets a cover</figcaption></figure>
+    </div>
+
+    <hr class="rule">
+
+    <h2>The problem</h2>
+    <p>Discipline was never the issue. Memory was. I keep these routines without much negotiation; what slips is the tally. Was that two nights this week or three? When did the plants last get water? How long since I touched up my roots?</p>
+    <ul class="perspective">
+      <li><strong>The spreadsheet did math, not overview.</strong> About 300 days of walks, with formulas I'd built myself, but it couldn't show me a week at a glance.</li>
+      <li><strong>Not every day is a walking day.</strong> Most trackers treat a zero as a failure. My week has a rhythm, and the tool should respect it rather than nag.</li>
+      <li><strong>Everything else had no home.</strong> Actives, devices, hair and chores lived in a notes app or nowhere, which in practice meant my memory.</li>
+    </ul>
+
+    <h2>The core idea</h2>
+    <p>An overview, not a nag. Each routine keeps its own rhythm: walking on Monday, Wednesday and Friday; a skin device four times in any seven days; peptides on fixed days; a retinoid two to three times a week; a hair wash twice a week; the plants about every two weeks. Home Base knows each rhythm, shows the last two weeks on one grid, and only raises what's ready today.</p>
+
+    <hr class="rule">
+
+    <h2>How it works</h2>
+    <div class="carousel" data-carousel>
+      <div class="car-head"><span class="car-count" aria-live="polite">1 / 15</span><button type="button" class="car-btn" data-dir="-1" aria-label="Previous feature">&#8249;</button><button type="button" class="car-btn" data-dir="1" aria-label="Next feature">&#8250;</button></div>
+      <div class="car-track" tabindex="0" aria-label="Features, scroll sideways">
+        <article class="slide"><figure><img src="img/homebase-rows.jpg?v=2" alt="The Today screen scrolled to the grid: rows for Movement, Walking, Tretinoin, NOOD, Peptide, Hair wash, Microneedle, Roots, Plants, Room refresh and Photo cleanup, each with an arrow and a short note such as every 3 days or Sun &amp; Wed, across two weeks of black done squares, pale planned squares and deep salmon squares for today." loading="lazy"></figure><div class="slide-copy"><h3>Two weeks at a glance</h3><p>The home screen is my spreadsheet, made readable: one row per routine, one square per day for the last two weeks. Black is done, an outline is planned, pink is ready today, and shorter walks show lighter. Patterns jump out without a number, like which days I wash my hair.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-health.jpg?v=1" alt="The top of the Today screen: Home day. Today, Room refresh and Photos in pink chips. Below, two numbers from Health, Steps 6,240 and Exercise 52 min, then a calendar line, Coffee with Sam at 3pm, Book club at 7:30pm, with an x to hide it." loading="lazy"></figure><div class="slide-copy"><h3>Health, both ways</h3><p>An Apple Shortcut I built sends the day's steps and exercise minutes from Health, right after I close my strength-training app and again at night. They sit under the headline as two plain numbers, with no rings to close. A second shortcut sends walking-pad miles the other way, into Health, the one activity my phone can't see. It only ever sends miles it hasn't sent before, so nothing logs twice. Both talk to private endpoints that accept one kind of record and nothing else. The same line can show today's calendar, read-only, with an x to hide it.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-tonight.jpg?v=3" alt="The same screen after 6pm, now black: the headline reads Tonight. Two rows, Room refresh and Phone photo cleanup, each with Log, then Tomorrow: NOOD then hair, a calendar line, Book club at 7:30pm, and the grid underneath in white and dark grey." loading="lazy"></figure><div class="slide-copy"><h3>Tonight</h3><p>A headline says what kind of day it is, Office day, Home day or Away, and one line names what's left today and tomorrow. After six the screen turns dark, the headline becomes Tonight, and only the evening routines are left.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-daytype.jpg?v=1" alt="What kind of day? on pink, opened from the headline: Office day, ticked as the usual Tuesday, Home day, Vacation, which pauses reminders, and Out of office, for sick, PTO or other, which also pauses reminders." loading="lazy"></figure><div class="slide-copy"><h3>What kind of day?</h3><p>The headline is also a switch. Tap it to make today an office day, a home day, vacation, or out of office for sick days and anything else I'd rather not explain. Then, like turning off an iPhone alarm, it asks: just today, or until I switch it back? For office and home, the second option moves the weekly pattern itself.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-due.jpg?v=1" alt="The Reminders tab: Gentle reminders. When you’re ready lists Room refresh and Phone photo cleanup, each with Not now and Log buttons. Coming up lists NOOD Flasher, Hair wash, Walking, Tretinoin, Peptide, Water the plants and Scalp microneedling, each with a day such as Tomorrow or Mon 30." loading="lazy"></figure><div class="slide-copy"><h3>Fast when I know, careful when I don't</h3><p>Every row has an arrow and gives way when pressed, so it's obvious what opens. Holding today's square logs it on the spot, and on the Reminders tab a swipe right logs and a swipe left sets it aside. Below what's due sit my to-dos, ranked by how much better I'd feel once each was done.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-dial.jpg?v=4" alt="The walk log on a salmon pink screen: Log a walk, with today, steps and burn along the top, then a dial turned to 1.4 miles under a black marker, reading makes 1.4 mi, about 3,080 steps. Below, the three inclines each show their burn: flat 61, small incline 129, large incline 163. A button reading Log 1.4 mi." loading="lazy"></figure><div class="slide-copy"><h3>Turn a dial to log</h3><p>Logging is one full-screen question: turn a day dial to the marker and confirm, which makes yesterday as easy as today. Turn it forward and the same action becomes a plan. Walks get a dial in tenths of a mile, and each incline shows its burn, worked out with the ACSM walking equation from the measured height of each prop: 6.1% and 9.2%.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-nottoday.jpg?v=1" alt="Log a room refresh on pink: a day dial on Today, Sat 28, due today, with Log it today and an outlined Not today button. Underneath: Clears it from today. Back tomorrow." loading="lazy"></figure><div class="slide-copy"><h3>Rest days are rest days</h3><p>Anything due can be waved off with Not today. Planning it for tomorrow does the same thing. Nothing ever shows zero miles, a plan I don't keep simply disappears, and roots only say when they're ready again, not that I'm late.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-pep.jpg?v=1" alt="The Peptide log on pink: On since Aug 30, 3 months, vial 3 started Nov 6, a dose field, and a note that it logs itself every Mon and Fri at this dose, above a day dial." loading="lazy"></figure><div class="slide-copy"><h3>Routines that log themselves</h3><p>Some things happen on fixed days at a set dose, so the app assumes them. Every Monday and Friday logs itself with the current dose and vial number. I only open it to change the dose, start a new vial, skip a day, or mark that I've stopped.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-move.jpg?v=1" alt="Movement on pink: Pick one. Two black cards, Qi gong, Fig. 01 to 07, 5 min, calm start, and Lift prep, Lift 01 to 07, 5 min, glutes, hips, back, each with a small salmon pictogram. A link below: Log it without a guide." loading="lazy"></figure><div class="slide-copy"><h3>Two ways to move</h3><p>The Movement row has two equal ways in: five minutes of lymphatic qi gong for a calm start, or five minutes of banded glute activation and mobility before I lift. Either one fills in the day.</p></div></article>
+        <article class="slide"><figure><video src="img/homebase-qigong.mp4?v=2" poster="img/homebase-qigong.jpg?v=2" autoplay muted loop playsinline preload="metadata" aria-label="The guided routine: on pink, Up next, Tap the hollows, counts down from five. The screen turns white as the move starts: a black pictogram with salmon dots lighting up from the collarbones down, labelled FIG. 02, a huge seconds count and Next, Sweep up. It moves on to Sweep up, Bent-over twist and Hula hoop, each with dashed salmon arrows showing the motion." style="background:#fff"></video></figure><div class="slide-copy"><h3>A guided five minutes</h3><p>Every move gets five seconds to get into position, then forty seconds of movement, with a chime at each change, so I can follow along without touching the phone. The order changes each day so it never goes stale, and the screen stays awake. The figures are drawn in code like plates from an old exercise manual: a bold pictogram, dashed arrows for the motion, and a figure number.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-qigong-done.jpg?v=3" alt="The qi gong finish screen on pink: Done., a Victorian portrait cameo, Seven moves, 5:00. In the grid for today. Two buttons: a black Lift prep, glutes, hips, back, 5 min, and an outlined Keep going, more qi gong, 5 min. Along the bottom: this week, time 5:00, moves 7." loading="lazy"></figure><div class="slide-copy"><h3>Five more, if I want them</h3><p>The finish screen offers another round rather than demanding one: more qi gong from the Eight Brocades, or Lift prep if I'm heading to the weights. Lift prep also sits on the Today screen, because I often lift hours after getting ready.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-lockin.jpg?v=1" alt="Lock in on white: Clear out the hall cupboard, Just this. The screen stays on. A huge countdown, 18:42, of 20 minutes, with Pause and Done early underneath." loading="lazy"></figure><div class="slide-copy"><h3>Lock in</h3><p>For the to-do I keep putting off. Lock in gives it 10, 20, 30, 45 or 60 minutes, keeps the screen awake and chimes at the end, then asks Done? Yes ticks it off. Not yet just closes, with no record kept.</p></div></article>
+        <article class="slide"><figure><video src="img/homebase-meow.mp4?v=3" poster="img/homebase-meow.jpg?v=3" autoplay muted loop playsinline preload="metadata" aria-label="A match cut of Victorian portraits of women and cats, eyes aligned, cutting faster until it lands on Carl Kahler's black cat with the words You’re really doing it in pink, above 5,000 steps and a Keep going button." style="background:#0d0a08"></video></figure><div class="slide-copy"><h3>A small reward</h3><p>When a commitment lands, such as a second retinoid night in a week or 5,000 steps in a day, a match cut plays: eighteen public-domain Victorian portraits of women and cats, eyes aligned, cutting faster until it lands on one final face and one line. The same technique I built for the civics app, turned into a celebration.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-cover.jpg?v=2" alt="The Year tab: a pink weekly cover headed This week, No. 47, with a Victorian black cat cameo and the line A gentle week. Qi gong five mornings. Three walks on the pad. One lift crossed off. Stats underneath: 4.6 miles, 3 walks, 5 of 7 qi gong, 1 lift. Below, November poster, No. 11, The year in miles, a ring of monthly wedges totalling 257 miles." loading="lazy"></figure><div class="slide-copy"><h3>A cover for every week</h3><p>The Year tab opens on the week, numbered like an issue: No. 47, a few plain sentences about what happened, and four numbers. Each month gets a poster of the year in miles, which saves as an image. It's the record read back to me, with nothing to act on.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-patterns.jpg?v=1" alt="The Year tab scrolled to What I’m noticing: Hair wash has drifted from Tuesdays to Mondays, Tretinoin usually lands on Tuesdays and Fridays. Below, The last four weeks lists each routine with its pace against the commitment, marked on pace, close or under." loading="lazy"></figure><div class="slide-copy"><h3>Patterns, not streaks</h3><p>Each routine is compared with the commitment I set over the last four weeks, and the app suggests when a commitment should change rather than when I failed it. Every line is built from real logs, including about 300 days and roughly 1,000 miles imported from the old spreadsheet, cleaned up and flagged.</p></div></article>
+      </div>
+    </div>
+    <script>
+    document.querySelectorAll('[data-carousel]').forEach(function(c){var tr=c.querySelector('.car-track'),sl=tr.querySelectorAll('.slide'),ct=c.querySelector('.car-count'),bs=c.querySelectorAll('.car-btn');
+      function idx(){var x=tr.scrollLeft,best=0,d=1e9;sl.forEach(function(s,i){var dd=Math.abs(s.offsetLeft-tr.offsetLeft-x);if(dd<d){d=dd;best=i;}});return best;}
+      function upd(){var i=idx();ct.textContent=(i+1)+' / '+sl.length;bs[0].disabled=i===0;bs[1].disabled=i===sl.length-1;}
+      bs.forEach(function(b){b.addEventListener('click',function(){var i=Math.max(0,Math.min(sl.length-1,idx()+(+b.dataset.dir)));tr.scrollTo({left:sl[i].offsetLeft-tr.offsetLeft,behavior:'smooth'});});});
+      tr.addEventListener('scroll',function(){clearTimeout(tr._t);tr._t=setTimeout(upd,60);});upd();});
+    </script>
+
+    <hr class="rule">
+
+    <h2>Design direction</h2>
+    <p>I wanted it to feel like nothing else I'd built, so I called it Julia Studios and borrowed the discipline of Acne Studios: a bold, plain wordmark, a lot of white, and one soft pink that does all the talking.</p>
+    <ul class="perspective">
+      <li><strong>One color, one job:</strong> black and white everywhere, and salmon pink only for things that are due now: the logging screen, today's chips and the squares that are ready. If it's pink, it wants something from me.</li>
+      <li><strong>One typeface:</strong> Schibsted Grotesk, bold and tight for headings, regular for everything else. I tried a serif and a cream palette first; it looked like a lifestyle catalog.</li>
+      <li><strong>Edited like a magazine:</strong> a small masthead, one big headline, a weekly cover and a monthly poster. Everything else stays quiet so the headline can do the work.</li>
+      <li><strong>Spreadsheet bones, instrument details:</strong> the home screen is a plain grid because that's how I already read my habits. I tried a ring of concentric tracks first; it looked like an instrument and told me nothing at a glance, so the ring moved to where turning makes sense. Logging uses tick-mark dials and hairlines, and turning one feels more deliberate than picking from a list.</li>
+      <li><strong>Built for a phone in one hand:</strong> three labelled tabs under the thumb, Reminders, Today and Year, with Today in the middle. Icons alone kept me guessing, so the labels stayed. The dials hold the gesture so a turn never becomes a swipe.</li>
+      <li><strong>A little strangeness:</strong> Victorian cameos turn up on the weekly cover, the guide and the app icon, where a white cat with one blue eye and one gold one sits in a pink oval.</li>
+    </ul>
+    <figure style="margin:8px 0 0"><img src="img/homebase-icon.jpg?v=1" alt="The Home Base app icon: a salmon pink square with an oval Victorian cameo of a fluffy white cat with one blue eye and one gold eye." loading="lazy" style="display:block;width:120px;height:120px;border-radius:27px"><figcaption style="font-size:12px;color:var(--graphite);margin-top:10px;letter-spacing:0.01em">The app icon</figcaption></figure>
+
+    <hr class="rule">
+
+    <h2>How it's built</h2>
+    <p>Everything runs on free plans, and costs get flagged before anything is added.</p>
+    <div class="case-grid">
+      <p class="case-label">Claude</p>
+      <div class="case-body"><p>Product partner for the data model, the math, the design directions, the code and the deploys. It tested every change against my real history and sample data before it went live, and found, downloaded and aligned the public-domain portraits for the match cut.</p></div>
+
+      <p class="case-label">Vercel and Supabase</p>
+      <div class="case-body"><p>It started as a private Claude artifact and moved to its own address once it was worth keeping: a home-screen web app on Vercel, with a Supabase database locked to my account by row-level security.</p></div>
+    </div>
+
+    <p class="closing">The same method as Mower Ledger and the civics app: find the real problem under the stated one, write the rules down precisely, and make the everyday version of it a pleasure to use.</p>
+
+  </main>
+</div>
+</body>
+</html>

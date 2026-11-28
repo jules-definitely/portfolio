@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Civics, cut.</title>
+<h1>Civics, cut.</h1>
+<p id="explain" hidden>Your saved progress can move with you to the new site.</p>
+<p><a id="open" href="https://civics-mnemonic-app.vercel.app/">Open Civics, cut.</a></p>
+<script>
+const destination = "https://civics-mnemonic-app.vercel.app";
+let progress;
+try {
+  progress = localStorage.getItem("book_streak_v1");
+} catch {
+  // The app is still available when browser storage is disabled.
+}
+if (progress) {
+  const link = document.getElementById("open");
+  document.getElementById("explain").hidden = false;
+  link.textContent = "Continue with my saved progress";
+  link.addEventListener("click", (event) => {
+    event.preventDefault();
+    const fragment = new URLSearchParams({ progress });
+    location.replace(destination + "/migrate-progress.html#" + fragment);
+  });
+} else {
+  location.replace(destination + "/");
+}
+</script>
+</html>

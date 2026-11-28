@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Julia Weikel | civics app</title>
+<meta name="description" content="Turning a static government question list into a study system: a personal build, directed through AI tools.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Julia Weikel | civics app">
+<meta property="og:description" content="Turning a static government question list into a study system: a personal build, directed through AI tools.">
+<meta property="og:url" content="https://juliaweikel.fyi/civics.html">
+<link rel="stylesheet" href="style.css?v=20261126b">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div>
+      <div class="portrait">
+        <img src="portrait.jpg" alt="Julia Weikel">
+      </div>
+      <a href="index.html" class="brandmark">Julia Weikel
+        <span class="role">Marketing systems, brand &amp; partner strategy</span>
+      </a>
+      <nav class="pagenav">
+      <a href="index.html">home</a>
+      <a href="strategy.html">strategy</a>
+      <a href="brand.html">brand</a>
+      <a href="content.html">content</a>
+      <a href="ai-systems.html">ai systems</a>
+      <a href="workflows.html">agentic workflows</a>
+      <span class="nav-group">self-initiated</span>
+      <a href="mower.html">mower ledger</a>
+      <a href="homebase.html">home base</a>
+      <a href="civics.html" class="active">civics app</a>
+      </nav>
+    </div>
+    <div class="sidebar-foot">
+      Seattle, WA<br>
+      <a href="https://www.linkedin.com/in/juliaweikel/">linkedin.com/in/juliaweikel</a>
+    </div>
+  </aside>
+  <main>
+    <div class="mobile-nav">
+    <a href="index.html">home</a>
+    <a href="strategy.html">strategy</a>
+    <a href="brand.html">brand</a>
+    <a href="content.html">content</a>
+    <a href="ai-systems.html">ai systems</a>
+    <a href="workflows.html">agentic workflows</a>
+    <span class="nav-group">self-initiated</span>
+    <a href="mower.html">mower ledger</a>
+    <a href="homebase.html">home base</a>
+    <a href="civics.html" class="active">civics app</a>
+    </div>
+
+    <p class="eyebrow">Personal build · Live</p>
+    <h1>Turning a static government question list into a study system.</h1>
+    <p class="lede">I became a U.S. citizen in 2024. To prepare for the civics test, I built my own way of memorizing it, then shared the method with a few colleagues preparing for their own interviews.</p>
+    <p>Turning that method into an app was a challenge I set myself, to learn the build process from end to end. The official study material is a flat list: 128 questions on the current test, many with several accepted answers. I rebuilt it as structured data with explicit rules, then directed AI tools to turn it into an interactive study app. It's called Civics, cut.: every fact cut down to its essentials and turned into a clue.</p>
+    <p class="textlinks"><a href="civics-app/" target="_blank" rel="noopener">Open Civics, cut.</a></p>
+
+    <div class="shots">
+      <figure><img src="img/civics-cover.jpg?v=3" alt="The home screen: the wordmark Civics, cut. with cut. highlighted in yellow, a black band reading 23 days to your interview, about 5 facts a day gets you there, then today's clue with its question and a Show the answer button." loading="lazy"><figcaption>A clue a day, and a deadline</figcaption></figure>
+      <figure><img src="img/civics-card.jpg?v=4" alt="A study card reading There are 100 U.S. senators, with icons showing 2 seats times 50 states equals 100, the numbers highlighted in yellow." loading="lazy"><figcaption>Icons that spell the answer</figcaption></figure>
+      <figure><img src="img/civics-question.jpg?v=3" alt="Question mode: the officer's question How many U.S. senators are there?, with icons reading 2 seats times 50 states equals a highlighted question mark, and a Show the answer button." loading="lazy"><figcaption>Question mode: answer like the interview</figcaption></figure>
+    </div>
+
+    <hr class="rule">
+
+    <h2>By the numbers</h2>
+    <ul class="perspective">
+      <li><strong>128 questions, 124 cards.</strong> Four pairs of official questions share the same answer, so each pair is taught once.</li>
+      <li><strong>279 accepted answers became 111 taught facts</strong> in the curated data: 60% less to memorize, with every alternative kept on record.</li>
+      <li><strong>65 questions</strong> accept more than one answer. Each was resolved with a scored, documented choice.</li>
+      <li><strong>121 of 124 cards</strong> carry an icon row that spells out the answer. The other three keep a clue that already worked: a song, a word pattern and a translation.</li>
+    </ul>
+
+    <hr class="rule">
+
+    <h2>The challenge</h2>
+    <p>Existing prep tools copy the official format: question, a list of accepted answers, a quiz. That asks people to memorize more than they need to, ties recall to one wording of each question, and treats 128 items as unrelated even when many share a person, a number or a pattern. The problem was the format, not the content.</p>
+
+    <h2>Choices and trade-offs</h2>
+    <div class="case-grid">
+      <p class="case-label">Audience</p>
+      <div class="case-body"><p>Fluent English speakers who know mainstream Western pop culture, including long-term immigrants from English-speaking countries. Narrowing the audience let the memory hooks be specific instead of generic; ESL learners are a later version, not an afterthought.</p></div>
+
+      <p class="case-label">Positioning</p>
+      <div class="case-body"><p>Serious learning for unserious people: exact content, playful hooks. Accuracy is protected by keeping the fact and the hook in separate layers.</p></div>
+
+      <p class="case-label">Interaction</p>
+      <div class="case-body"><p>A book you reread, with self-testing as an option rather than the default, and a full mock interview for when you're ready. Quiz-first was built, tested against how people actually study, and replaced.</p></div>
+
+      <p class="case-label">Success measure</p>
+      <div class="case-body"><p>Coming back voluntarily, not self-reported pass rates, which are too unreliable to collect.</p></div>
+    </div>
+
+    <hr class="rule">
+
+    <h2>The system</h2>
+    <p>Every stage has an explicit rule, so it gives the same result whether I apply it or an AI tool does.</p>
+    <div class="case-grid">
+      <p class="case-label">Facts, not questions</p>
+      <div class="case-body"><p>Each page states one fact. Several official question wordings link to the same fact, so it can be recalled however it's asked.</p></div>
+
+      <p class="case-label">One answer each</p>
+      <div class="case-body"><p>Where USCIS accepts several answers, each option is scored on distinctiveness, how easy it is to picture, brevity and hook potential. One is taught; the rest stay on record. Every choice is checked against the whole set, which caught a duplicate a section-by-section review missed.</p></div>
+
+      <p class="case-label">Grouping</p>
+      <div class="case-body"><p>Facts that share a person are learned as a set (five facts whose answer is "the President"). Facts that are easy to confuse sit side by side, capped at a few per group so the card never becomes the overload it's meant to fix.</p></div>
+
+      <p class="case-label">Icon clues</p>
+      <div class="case-body"><p>Every icon stands for a word in the answer, so the row reads like a rebus. The test for every card: could you rebuild the answer from the icons alone?</p></div>
+
+      <p class="case-label">Trust</p>
+      <div class="case-body"><p>The plain fact and the memory hook are separate layers, so the hook can be playful without risking accuracy. Officeholder answers carry an asterisk and a note to check them before an interview. Facts about sensitive history get plain, literal icons with no wordplay.</p></div>
+    </div>
+
+    <h3 class="subhead">One fact, start to finish</h3>
+    <ol class="steps">
+      <li><strong>Official:</strong> "How many U.S. senators are there?" Answer: "One hundred (100)."</li>
+      <li><strong>Restate:</strong> "There are 100 U.S. senators."</li>
+      <li><strong>Check:</strong> "Two senators per state" already exists elsewhere, so the cards link instead of teaching 100 as an isolated number.</li>
+      <li><strong>Group:</strong> paired with 435 House members, two numbers about the same institution.</li>
+      <li><strong>Icon clue:</strong> 2 seats × 50 states = 100. The icons derive the answer, so it never has to be memorized raw.</li>
+      <li><strong>Rehearse:</strong> switch to Question mode. The officer asks "How many U.S. senators are there?" and the icons read "2 seats × 50 states = ?". Answer out loud, then tap "Show the answer."</li>
+      <li><strong>Test:</strong> in a mock interview it can come up among 20 random questions. A miss sends it to the practice list.</li>
+    </ol>
+
+    <hr class="rule">
+
+    <h2>Directing AI</h2>
+    <p>I owned the audience, the rules, the answer choices and the quality bar. AI tools handled the volume: drafting at scale, writing code, drawing icons. Where it broke was more instructive than where it worked.</p>
+    <div class="case-grid">
+      <p class="case-label">Wrong product</p>
+      <div class="case-body"><p>The first build was a well-made quiz, which was the wrong product. I hadn't stated how it would be used, so the tool defaulted to the standard for the category. I defined the interaction model and rebuilt it as a book you reread.</p></div>
+
+      <p class="case-label">Vague direction</p>
+      <div class="case-body"><p>Asked for icons, the tool produced topic labels: one scroll stood in for 18 different facts. I rewrote the direction as a rule anyone can test and redrew the full set against it.</p></div>
+
+      <p class="case-label">Quality gates</p>
+      <div class="case-body"><p>Checks against the whole set, not one section at a time; every card rendered and reviewed on a phone before publishing; and a plain statement of anything that couldn't be verified.</p></div>
+    </div>
+
+    <div class="compare">
+      <figure><p class="compare-label">September prototype</p><img src="img/civics-before-card.jpg?v=1" alt="The original prototype card for 'There are 100 U.S. senators': a generic Capitol icon and a red badge reading 100." loading="lazy"></figure>
+      <figure><p class="compare-label">Today</p><img src="img/civics-after-card.jpg?v=3" alt="Today's card for the same fact: icons reading 2 seats times 50 states equals 100." loading="lazy"></figure>
+      <figcaption>The same fact before and after the icon rule. The first icon names the topic; the second spells out the answer.</figcaption>
+    </div>
+
+    <hr class="rule">
+
+    <h2>Refining the rules</h2>
+    <p>Once every card was built, I went through the app as a learner and logged what didn't trigger recall. The fixes weren't one-off tweaks. Each became a rule applied across the whole set, so the system got stricter rather than messier.</p>
+    <div class="case-grid">
+      <p class="case-label">People</p>
+      <div class="case-body"><p>A generic person icon tells you nothing. Every person now gets a clue to their name: a chain link for Link-coln, a ham for Ham-ilton, a washing machine for Wash-ington, or the name people actually use, like FDR and MLK.</p></div>
+
+      <p class="case-label">Countries</p>
+      <div class="case-body"><p>Swords say "war," not which country, and the country is usually the answer. Countries are now flags, and war-entry facts read as two-line stories: USA entered two wars, Korea and Vietnam, to stop communism.</p></div>
+
+      <p class="case-label">Meanings</p>
+      <div class="case-body"><p>A symbol keeps one meaning everywhere. An up-and-right arrow always means rights; a broken chain always means freedom; a passport always means Secretary of State.</p></div>
+    </div>
+    <div class="pairs">
+      <figure><img src="img/civics-pair-94.jpg?v=3" alt="Lincoln card before: a generic person icon. After: a chain link captioned Link-coln, next to a broken chain for freed the slaves." loading="lazy"><figcaption>People: a blank figure became a name clue, Link-coln.</figcaption></figure>
+      <figure><img src="img/civics-pair-110.jpg?v=3" alt="Korea and Vietnam card before: two sword icons. After: USA flag, entered, 2 wars, then the Korea and Vietnam flags, stop communism." loading="lazy"><figcaption>Countries: swords became flags, and the card became a two-line story.</figcaption></figure>
+      <figure><img src="img/civics-pair-9.jpg?v=3" alt="Declaration card before: a remove-link icon for free from Britain. After: a drawn broken chain and the British flag." loading="lazy"><figcaption>Meanings: a "remove link" button icon became a real broken chain for freedom.</figcaption></figure>
+    </div>
+    <figure class="wide"><img src="img/civics-clues.jpg?v=4" alt="Six icon rows from the app: USA entered 2 wars, Korea and Vietnam, to stop communism; Link-coln and the Emancipation Proclamation; MLK fought for civil rights; Japan attacks Pearl Harbor and the USA enters World War II; Ham-ilton was the first Secretary of the Treasury; World War II in the 1900s." loading="lazy"><figcaption>Name clues, flags and two-line stories, after the review round</figcaption></figure>
+
+    <hr class="rule">
+
+    <h2>Design direction</h2>
+    <p>Nearly every civics resource I found leaned on flags, eagles and red, white and blue, or tried to look like a government site. I wanted the opposite: something that reads like a smart puzzle, not a kids' app or a form. The look comes from the method itself. Studying comes down to two marks, a line through what you don't need and a highlighter on what you keep.</p>
+    <ul class="perspective">
+      <li><strong>Cut and keep:</strong> ink black and white, plus one highlighter yellow that only ever means "kept": the word cut. in the name, the numbers inside a clue, the practice list, the daily pace and a passed interview. No grey, no second accent.</li>
+      <li><strong>The name is the method:</strong> Civics, cut. The home screen ends on a real fact being edited, struck through and highlighted down to Washington, first President, so the method explains itself in one glance.</li>
+      <li><strong>A crossword lattice:</strong> clues sit in equal squares with shared lines, and progress is a 124-square lattice that fills in black. The puzzle reference is structural, not decorative.</li>
+      <li><strong>Type for calm reading:</strong> one sharp sans for everything you scan, and a serif only for the officer's question, so it reads like being asked. I considered a monospaced, training-log direction and dropped it: fixed-width type is measurably slower to read, and this app is all reading.</li>
+      <li><strong>One loud moment:</strong> the interview countdown is a solid black band with the number set huge. Everything else on the screen stays quiet.</li>
+    </ul>
+
+    <hr class="rule">
+
+    <h2>Designing the first impression</h2>
+    <p>I wanted someone landing on the app for the first time to understand how it works without instructions: study the facts, set aside the ones that aren't sticking, and watch the whole test fill in. The home screen does that job, so every element on it had to explain the experience, not just decorate it.</p>
+    <div class="case-split">
+      <div class="case-grid">
+        <p class="case-label">One clear start</p>
+        <div class="case-body"><p>The home screen opens on today's clue, a real card to answer, because answering is what builds memory. Below it, the main button always reads "Study all 124 facts." An earlier version switched to "Keep learning" once there was saved progress, which told a first-time visitor they were mid-way through something they had never started.</p></div>
+
+        <p class="case-label">Show the loop upfront</p>
+        <div class="case-body"><p>The practice list is visible from the first visit, marked "Empty for now," with a one-line hint on how cards get there. Showing it empty teaches the core habit before anyone needs it: as you study, set aside what isn't sticking.</p></div>
+
+        <p class="case-label">Progress you can see</p>
+        <div class="case-body"><p>A lattice of 124 squares, one per fact: white while learning, black once known, yellow when it's on the practice list. The whole test at a glance, and any square opens its fact.</p></div>
+
+        <p class="case-label">One name per idea</p>
+        <div class="case-body"><p>"Add to practice" on a card, "Practice list" on the home screen and in practice mode. Internal words like "flagged" and "clusters" were replaced with plain ones: chapters for topics, threads for the people and themes that run across them.</p></div>
+
+        <p class="case-label">Another way in</p>
+        <div class="case-body"><p>Besides studying by topic, people can study by person or theme. Any card that belongs to a set links to the rest of it in a pop-up that closes back to the same card.</p></div>
+
+        <p class="case-label">Learn, then rehearse</p>
+        <div class="case-body"><p>A Fact | Question switch sits above every card. Fact mode is for learning; Question mode shows the officer's actual question, keeps the icons as clues and hides any number or name that is the answer. It replaced a "Hide the fact" toggle that sat in a row with the card actions, where a reviewer read it as a third way to sort cards rather than a way to study. Moving it to its own switch made the difference between a study mode and a card action visible.</p></div>
+
+        <p class="case-label">A deadline, made doable</p>
+        <div class="case-body"><p>Everyone studying for this test has a date, or is waiting for one. The home screen asks for it: "Not scheduled yet" until it's added, then a countdown and a daily pace worked out from what's left to learn: "23 days to your interview. About 5 facts a day gets you there." A deadline that feels like pressure becomes a small number to hit each day.</p></div>
+
+        <p class="case-label">Found on its own</p>
+        <div class="case-body"><p>A quiet credit line links back to this page, for anyone who finds the app without the portfolio around it.</p></div>
+      </div>
+      <figure class="phone"><img src="img/civics-home-progress.jpg?v=2" alt="The home screen in use: 31 of 124 known above a lattice of 124 squares, black where known and yellow for three practice-list facts, then Study all 124 facts, Mock interview, last run 12 of 15, a pass, and Practice list, 3 facts kept aside." loading="lazy"><figcaption>The home screen after a first session</figcaption></figure>
+    </div>
+
+    <hr class="rule">
+
+    <h2>Designed around how memory works</h2>
+    <p>The official list is organized for the people who wrote the test. I organized the app for the people taking it, around well-established principles of how memory and motivation work. Each feature is there because of one of them.</p>
+    <div class="case-grid">
+      <p class="case-label">Association</p>
+      <div class="case-body"><p>New information sticks better when it attaches to something already known. That's why facts are grouped around familiar people, and why every person gets a name clue: a washing machine for Wash-ington gives the fact somewhere to land.</p></div>
+
+      <p class="case-label">Retrieval practice</p>
+      <div class="case-body"><p>Pulling a fact out of memory strengthens it far more than rereading it. Question mode turns every card into the interview: the officer's question, the icon clues, and the answer hidden until you've said it. Practice that looks like the test transfers best to the test, which is also why there's a full mock interview.</p></div>
+
+      <p class="case-label">Telling similar things apart</p>
+      <div class="case-body"><p>Facts that look alike blur together when studied separately. Seeing them side by side, like the 15th, 19th and 26th Amendments in the voting rights set, or 6-year and 2-year terms, makes the differences stand out.</p></div>
+
+      <p class="case-label">Many ways in</p>
+      <div class="case-body"><p>The same fact can be reached by topic, by person or by theme. Each route is another set of connections back to it, and choosing the route keeps people in control of how they study: work through a topic, follow a person through history, or drill the numbers that trip people up.</p></div>
+
+      <p class="case-label">Knowing what you don't know</p>
+      <div class="case-body"><p>The practice list asks people to judge their own recall and come back to what isn't sticking, rather than spending equal time on everything.</p></div>
+
+      <p class="case-label">Visible progress</p>
+      <div class="case-body"><p>People put in more effort as a goal comes into view. The grid of 124 squares makes progress concrete, and filling it in becomes its own reason to return. The interview countdown adds the other half of the goal, the finish line, and breaks the distance into a daily number. Milestones at a quarter, half, three quarters and all of it get a moment of their own.</p></div>
+    </div>
+    <div class="compare">
+      <figure><p class="compare-label">On a card</p><img src="img/civics-links.jpg?v=2" alt="A George Washington card with two links under the fact: All George Washington facts (2) and All facts about presidents (12)." loading="lazy"></figure>
+      <figure><p class="compare-label">One tap later</p><img src="img/civics-sheet.jpg?v=2" alt="A pop-up titled Amendments by number, theme, 9 facts, listing each amendment fact with its icon row, and a Study these 9 facts button." loading="lazy"></figure>
+      <figcaption>Many ways in: every card links to its people and themes, which open over the card and close back to it.</figcaption>
+    </div>
+
+    <p class="closing">These are design principles, not tested results. The measures below are how I'd find out which ones actually move recall.</p>
+
+    <hr class="rule">
+
+    <h2>Rehearsing the real thing</h2>
+    <p>Knowing every fact isn't the same as answering 20 questions out loud in front of an officer. The app is built to close that gap: a rehearsal that follows the real test's rules, and a reward for each stage of progress along the way.</p>
+    <div class="case-grid">
+      <p class="case-label">Mock interview</p>
+      <div class="case-body"><p>Up to 20 random questions from all 128, including ones already marked as known, because the officer won't skip them. It follows the 2025 rules: the interview stops the moment you reach 12 right (a pass) or 9 missed (a fail). People answer out loud, reveal the answer and mark themselves honestly. Anything missed goes straight to the practice list, so a bad run turns into a study plan instead of a dead end.</p></div>
+
+      <p class="case-label">A celebration worth seeing</p>
+      <div class="case-body"><p>Passing a mock interview, or reaching a quarter, half, three quarters or all of the facts, plays a short match cut: American portraits, from folk-art children to Lincoln, with the eyes locked to the same spot, cutting faster until it lands on a named figure from the facts and a dry line in highlighter, like "Ratified." or "You're doing it." The faces are reshuffled and the landing figure rotates, so it rarely plays the same way twice. Passing a mock interview always ends on "Ready for the real one." The milestone and the button are on screen from the first frame, so it never holds anyone up: you read while the faces change. Every image is public domain from the National Gallery of Art. It plays once per milestone, and anyone with reduced motion turned on sees a single still.</p></div>
+    </div>
+    <div class="case-split">
+      <div class="compare compare-tight">
+        <figure><p class="compare-label">Mark yourself honestly</p><img src="img/civics-mock-answer.jpg?v=2" alt="Mock interview, question 1 of 20: the officer's question, the answer revealed with its icon row, and I missed it and I got it buttons. A bar above counts right, missed and how many to pass." loading="lazy"></figure>
+        <figure><p class="compare-label">Stops at 12 right</p><img src="img/civics-mock-result.jpg?v=2" alt="Mock interview result: 12 of 15, You'd pass. The officer would stop here, after 15 questions. Below, the three missed questions with their answers, added to the practice list." loading="lazy"></figure>
+      </div>
+      <figure class="phone"><p class="compare-label">The celebration</p><video class="matchcut" src="img/civics-matchcut-screen.mp4?v=3" poster="img/civics-matchcut-screen-poster.jpg?v=2" autoplay muted loop playsinline aria-label="The app's celebration screen: a match cut of eleven American portraits with aligned eyes, landing on George Washington with You're doing it. in a yellow highlight, then A quarter of the way. 31 of 124 facts known. Keep going."></video><figcaption>The 25% milestone, as it plays in the app. Portraits: National Gallery of Art, public domain.</figcaption></figure>
+    </div>
+
+    <hr class="rule">
+
+    <h2>How I'd measure it</h2>
+    <p>If this were taken further, these are the signals I'd use to judge whether the system works:</p>
+    <ul class="perspective">
+      <li><strong>Return:</strong> do people come back on their own, on three or more separate days before their interview?</li>
+      <li><strong>Hook strength:</strong> which facts end up on people's practice lists, or keep needing "Show the answer"? Those hooks are weak and get reworked first.</li>
+      <li><strong>Rebus test:</strong> in Question mode, can someone new to the material answer from the icons alone?</li>
+      <li><strong>Accuracy:</strong> zero errors against the official list, and time-sensitive answers updated within a week of any change.</li>
+    </ul>
+
+    <p class="case-outcome">The result is a complete study app: all 128 questions on 124 cards, each pairing a plain, defensible fact with an icon clue that spells out the answer, built on rules precise enough to apply the same way every time.</p>
+
+    <p class="textlinks"><a href="civics-app/" target="_blank" rel="noopener">Open the civics app</a></p>
+
+    <p class="closing">With AI, the leverage is in the spec and the quality gates, not the prompt. The valuable work was writing rules precise enough to apply the same way 128 times, and checks that catch what looks right but isn't.</p>
+
+  </main>
+</div>
+<script>
+  (function () {
+    var v = document.querySelector("video.matchcut");
+    if (!v) return;
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { v.removeAttribute("autoplay"); v.pause(); return; }
+    v.muted = true;
+    function go() { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    if ("IntersectionObserver" in window) {
+      new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) go(); else v.pause(); }); }, { threshold: 0.25 }).observe(v);
+    } else { go(); }
+  })();
+</script>
+</body>
+</html>

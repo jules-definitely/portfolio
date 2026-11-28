@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Julia Weikel | agentic workflows</title>
+<meta name="description" content="Workflow samples from Foster marketing: what triggers each one, how it branches, and where a person decides">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Julia Weikel | agentic workflows">
+<meta property="og:description" content="Workflow samples from Foster marketing: what triggers each one, how it branches, and where a person decides">
+<meta property="og:url" content="https://juliaweikel.fyi/workflows.html">
+<link rel="stylesheet" href="style.css?v=20261126b">
+</head>
+<body>
+<div class="shell">
+  <aside class="sidebar">
+    <div>
+      <div class="portrait">
+        <img src="portrait.jpg" alt="Julia Weikel">
+      </div>
+      <a href="index.html" class="brandmark">Julia Weikel
+        <span class="role">Marketing systems, brand &amp; partner strategy</span>
+      </a>
+      <nav class="pagenav">
+      <a href="index.html">home</a>
+      <a href="strategy.html">strategy</a>
+      <a href="brand.html">brand</a>
+      <a href="content.html">content</a>
+      <a href="ai-systems.html">ai systems</a>
+      <a href="workflows.html" class="active">agentic workflows</a>
+      <span class="nav-group">self-initiated</span>
+      <a href="mower.html">mower ledger</a>
+      <a href="homebase.html">home base</a>
+      <a href="civics.html">civics app</a>
+      </nav>
+    </div>
+    <div class="sidebar-foot">
+      Seattle, WA<br>
+      <a href="https://www.linkedin.com/in/juliaweikel/">linkedin.com/in/juliaweikel</a>
+    </div>
+  </aside>
+  <main>
+    <div class="mobile-nav">
+    <a href="index.html">home</a>
+    <a href="strategy.html">strategy</a>
+    <a href="brand.html">brand</a>
+    <a href="content.html">content</a>
+    <a href="ai-systems.html">ai systems</a>
+    <a href="workflows.html" class="active">agentic workflows</a>
+    <span class="nav-group">self-initiated</span>
+    <a href="mower.html">mower ledger</a>
+    <a href="homebase.html">home base</a>
+    <a href="civics.html">civics app</a>
+    </div>
+
+    <p class="eyebrow">AI systems · Agentic workflows</p>
+    <h1>Five agentic systems I engineered to scale Foster's marketing operation, and how each one decides.</h1>
+    <p class="lede">Complex organizations run on handoffs between teams. I design the systems that carry them, so resourcing stays visible, partners stay aligned and people spend their time on judgment and craft.</p>
+    <p>Each sample shows what starts the workflow, what it reads, where it branches and where a person makes the call. Every system is built to be owned by the team that runs the work. Pick a case on any diagram to trace the path it takes. Names are replaced with roles, and each workflow is labeled with how far it has actually gone.</p>
+    <p class="textlinks"><a href="#coordination">Cross-project coordination</a><a href="#launch">Launch reporting</a><a href="#gifting">Guest gifting</a><a href="#editorial">Editorial planning</a><a href="#onboarding">Onboarding</a></p>
+
+    <hr class="rule">
+
+    <h2>How I engineer the logic</h2>
+    <ul class="perspective">
+      <li><strong>One issue, one record.</strong> A finding attaches to the task that coordinates the work, so its evidence and decision history stay in one place.</li>
+      <li><strong>Report before writing.</strong> New systems start read-only. Changes come after a person approves them.</li>
+      <li><strong>Verify after every change.</strong> The agent re-reads what it changed and checks whether someone else already did the work.</li>
+      <li><strong>Protect attention.</strong> One reminder at a checkpoint, then a private escalation. Runs with nothing new stay silent.</li>
+      <li><strong>People own commitments.</strong> Budgets, promises to other teams and anything sent outside Foster go back to a person.</li>
+      <li><strong>Report coverage honestly.</strong> An incomplete scan says what it missed and keeps the last good checkpoint.</li>
+    </ul>
+    <div class="kind-legend">
+      <span><i class="node-icon is-trigger"><svg viewBox="0 0 16 16"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></i>Trigger · what starts it</span>
+      <span><i class="node-icon is-reads"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></i>Reads · what it looks at</span>
+      <span><i class="node-icon is-decides"><svg viewBox="0 0 16 16"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></i>Decides · where it branches</span>
+      <span class="lg-person"><i class="node-icon is-person"><svg viewBox="0 0 16 16"><circle cx="8" cy="5.2" r="2.8"/><path d="M2.8 14.5c.6-2.9 2.6-4.4 5.2-4.4s4.6 1.5 5.2 4.4"/></svg></i>Person · where someone makes the call</span>
+      <span class="lg-writes"><i class="node-icon is-writes"><svg viewBox="0 0 16 16"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></i>Writes · what it creates or changes</span>
+    </div>
+    <p class="wf-legend"><span class="wf-status st-running">Running</span> on a schedule now <span class="wf-status st-ran">Ran</span> has recorded runs <span class="wf-status st-proto">Prototype</span> built and tested <span class="wf-status st-design">Designed</span> specified, not yet built</p>
+
+    <hr class="rule">
+
+<section class="wf" id="coordination">
+<p class="case-num">01 <span class="wf-status st-ran">Ran in production · handed to the project manager</span></p>
+<h2 class="case-title">A cross-project sweep that finds coordination problems and follows the fix through.</h2>
+<p class="wf-role"><span>My role</span>I designed and piloted the agent, then transferred it to our project manager, who now runs it.</p>
+<p>Foster&#x27;s marketing operation runs roughly a dozen channel projects across eight functions, fed by several intake paths. At that scale, the highest-value coordination happens between projects: shared production, aligned dates, and work that can be reused instead of rebuilt.</p>
+<p>I designed an agent that reads across the full portfolio, classifies each overlap, and recommends one action. A second sweep carries each approved decision through to verified completion, then the system was handed to our project manager to run.</p>
+<p class="wf-label">The complexity</p><div class="wf-problems">
+<div class="wf-problem"><p class="wf-problem-lead">Visibility ends at the project line.</p><p>Each project is well run on its own, but shared speakers, shoots and assets sit across several of them.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">One request, several dates.</p><p>Event, delivery, response and publish dates all drive different resourcing decisions.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Findings need a path to action.</p><p>A report is only useful if each item arrives with evidence, a recommendation and a place to decide.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Decisions and follow-through run on different clocks.</p><p>Discovery happens weekly; decisions and changes land any day. The system has to hold the thread between them.</p></div>
+</div>
+<p class="wf-label">How it decides <span class="wf-hint">Pick a case to trace its path</span></p>
+<div class="wf-canvas" data-flow>
+<div class="canvas-bar"><span class="canvas-name"><span class="canvas-dot"></span>Cross-project sweep</span><div class="flow-cases" role="group" aria-label="Follow a case">
+<button type="button" class="flow-case" data-path="t1 r1 q1 b-dates o1 p1 t2 r2 q2 b-approved" data-kind="observed" data-note="Student photography staffing was being discussed against the photo delivery date, not the event date. The sweep separated the two and flagged it on the coordinating task for the project manager.">The photographer and the wrong date</button>
+<button type="button" class="flow-case" data-path="t1 r1 q1 b-overlap o1 p1" data-kind="observed" data-note="The same headshot session was being tracked in two separate requests. The sweep recommended consolidating them so one team ran one session.">One headshot session, two requests</button>
+<button type="button" class="flow-case" data-path="t1 r1 q1 b-dates o1 p1 t2 r2 q2 b-done" data-kind="observed" data-note="A leadership post had conflicting publish dates. By the follow-up, it had already gone live and the requester had been told. The sweep verified both and closed the flag without sending another reminder.">A post that already went live</button>
+<button type="button" class="flow-case" data-path="t2 r2 q2 b-wait" data-kind="illustrative" data-note="A decision is still open at its checkpoint. The sweep sends one reminder, then escalates privately after two business days, so nothing stalls and nothing repeats.">Awaiting a decision</button>
+</div></div><div class="canvas-body">
+<div class="wf-lane" style="--n:2">
+<div class="wf-node is-trigger" data-id="t1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></span><span class="node-kind">Trigger</span></div><p class="node-title">Monday morning</p><p class="node-detail">Sweep across ~12 projects in eight marketing functions</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads" data-id="r1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Reads</span></div><p class="node-title">Changes since the last full scan</p><p class="node-detail">New and changed tasks and comments, related open work, relevant completed work</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-router" data-id="q1"><div class="router-head"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span><p class="router-q">What kind of overlap is this?</p><span class="router-count">6 paths</span></div><div class="router-paths" style="--cols:3">
+<div class="router-path" data-id="b-dup"><p class="path-if"><span class="port"></span>Same task listed in two projects</p><p class="path-then">Treat it as one record</p></div>
+<div class="router-path" data-id="b-adapt"><p class="path-if"><span class="port"></span>One story adapted for each channel</p><p class="path-then">Leave it alone. That&#x27;s the plan working.</p></div>
+<div class="router-path" data-id="b-overlap"><p class="path-if"><span class="port"></span>Two teams producing the same thing</p><p class="path-then">Recommend linking, sharing production or consolidating</p></div>
+<div class="router-path" data-id="b-dates"><p class="path-if"><span class="port"></span>Dates disagree</p><p class="path-then">Separate event, delivery, response and publish dates, then flag</p></div>
+<div class="router-path" data-id="b-reuse"><p class="path-if"><span class="port"></span>Something similar was done before</p><p class="path-then">Name what can be carried forward</p></div>
+<div class="router-path" data-id="b-none"><p class="path-if"><span class="port"></span>Nothing material</p><p class="path-then">No flag</p></div>
+</div></div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-lane" style="--n:2">
+<div class="wf-node is-writes" data-id="o1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Writes</span></div><p class="node-title">Priority report</p><p class="node-detail">Every finding linked with one recommended action. Approved ones become a single subtask with evidence and a definition of done.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-person" data-id="p1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="8" cy="5.2" r="2.8"/><path d="M2.8 14.5c.6-2.9 2.6-4.4 5.2-4.4s4.6 1.5 5.2 4.4"/></svg></span><span class="node-kind">Person</span></div><p class="node-title">Project manager decides</p><p class="node-detail">Replies in the thread in plain language</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-lane" style="--n:2">
+<div class="wf-node is-trigger" data-id="t2"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></span><span class="node-kind">Trigger</span></div><p class="node-title">Weekday mornings</p><p class="node-detail">Follow-up sweep</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads" data-id="r2"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Reads</span></div><p class="node-title">Flags and replies</p><p class="node-detail">Assignees and the current state of every related task</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-router" data-id="q2"><div class="router-head"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span><p class="router-q">Where does this decision stand?</p><span class="router-count">5 paths</span></div><div class="router-paths" style="--cols:3">
+<div class="router-path" data-id="b-approved"><p class="path-if"><span class="port"></span>Approved and the facts are clear</p><p class="path-then">Apply the change, re-read the task, record it on the flag, close</p></div>
+<div class="router-path" data-id="b-done"><p class="path-if"><span class="port"></span>Someone already did it</p><p class="path-then">Verify and close. No duplicate edit.</p></div>
+<div class="router-path" data-id="b-wait"><p class="path-if"><span class="port"></span>No answer yet</p><p class="path-then">One reminder. Private escalation after two business days.</p></div>
+<div class="router-path" data-id="b-human"><p class="path-if"><span class="port"></span>Touches budget, commitments or outside communication</p><p class="path-then">Hand it back to a person</p></div>
+<div class="router-path" data-id="b-quiet" style="grid-column:span 2"><p class="path-if"><span class="port"></span>Nothing changed</p><p class="path-then">Quiet run. No message.</p></div>
+</div></div>
+</div><div class="canvas-note" aria-live="polite" hidden></div></div>
+<p class="wf-label">The outcome</p><div class="case-grid">
+<p class="case-label">Results</p><div class="case-body"><p>In its recorded run it caught the photography date mix-up, a headshot session tracked twice and form-building capacity shared across projects. The follow-up sweep found four of five pilot decisions resolved and left the open one alone without re-asking.</p></div>
+<p class="case-label">Write rules</p><div class="case-body"><p>It writes only after approval, only reversible internal changes (a link, a dependency, a consolidated brief), and re-reads the task afterward to confirm. Budgets, commitments and outside communication go back to a person.</p></div>
+<p class="case-label">Handover</p><div class="case-body"><p>I packaged the prompts, scope, pilot register and escalation rules so the project manager could own the system. The transfer was sequenced so only one agent ever writes to a record.</p></div>
+</div></section>
+<hr class="rule">
+<section class="wf" id="launch">
+<p class="case-num">02 <span class="wf-status st-running">Running · Tuesday and Friday</span></p>
+<h2 class="case-title">Leadership briefs and a source-of-truth check for a multi-program launch.</h2>
+<p class="wf-role"><span>My role</span>I designed the reporting and verification workflow for the launch team, and review each brief before it goes to leadership.</p>
+<p>A multi-program launch brought together web, admissions, program leadership and engineering, with tuition, dates and credential pathways finalizing in parallel. Leadership needed a weekly view, and a shared overview needed to stay accurate as facts were confirmed.</p>
+<p>One sweep writes a Tuesday brief. Another checks Friday&#x27;s changes against the sources that own each fact and drafts exact edits for the overview, which I approve before anything is changed.</p>
+<p class="wf-label">The complexity</p><div class="wf-problems">
+<div class="wf-problem"><p class="wf-problem-lead">Schedules evolve faster than documents.</p><p>When a production schedule moves, every reference to it needs to follow.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Leadership needs a view without a meeting.</p><p>A weekly brief should come from the work itself, so owners can stay on the work.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Shared documents carry the brand.</p><p>Anything partners and prospects read has to match the sources that own each fact.</p></div>
+</div>
+<p class="wf-label">How it decides <span class="wf-hint">Pick a case to trace its path</span></p>
+<div class="wf-canvas" data-flow>
+<div class="canvas-bar"><span class="canvas-name"><span class="canvas-dot"></span>Launch reporting</span><div class="flow-cases" role="group" aria-label="Follow a case">
+<button type="button" class="flow-case" data-path="t1 r1 o1 p1" data-kind="observed" data-note="The November 24 brief noticed a newer web production schedule had replaced the dates still written in task descriptions, and surfaced an open engineering handoff.">A schedule that moved</button>
+<button type="button" class="flow-case" data-path="t2 r2 q1 b-conf p2 o2" data-kind="illustrative" data-note="The new figure is confirmed by the owning source, so the sweep drafts the exact sentence and location. The edit happens only after approval, against the live document.">Tuition is updated</button>
+<button type="button" class="flow-case" data-path="t2 r2 q1 b-conflict" data-kind="illustrative" data-note="The sweep lists the conflict with both sources and leaves the document alone until someone resolves it.">Two sources disagree</button>
+</div></div><div class="canvas-body">
+<div class="wf-lane" style="--n:4">
+<div class="wf-node is-trigger" data-id="t1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></span><span class="node-kind">Trigger</span></div><p class="node-title">Tuesday morning</p><p class="node-detail">Leadership brief</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads" data-id="r1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Reads</span></div><p class="node-title">Launch tasks</p><p class="node-detail">Subtasks, comments, owners, dates, dependencies</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-writes" data-id="o1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Writes</span></div><p class="node-title">Leadership brief</p><p class="node-detail">Last seven days, next two weeks, blockers, decisions needed</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-person" data-id="p1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="8" cy="5.2" r="2.8"/><path d="M2.8 14.5c.6-2.9 2.6-4.4 5.2-4.4s4.6 1.5 5.2 4.4"/></svg></span><span class="node-kind">Person</span></div><p class="node-title">I review and forward</p><p class="node-detail">Private to me first</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-lane" style="--n:2">
+<div class="wf-node is-trigger" data-id="t2"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></span><span class="node-kind">Trigger</span></div><p class="node-title">Friday afternoon</p><p class="node-detail">Source-of-truth check</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads" data-id="r2"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Reads</span></div><p class="node-title">This week&#x27;s changes</p><p class="node-detail">Checked against program guidance, approvals and admissions</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-router" data-id="q1"><div class="router-head"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span><p class="router-q">Is the change confirmed?</p><span class="router-count">3 paths</span></div><div class="router-paths" style="--cols:3">
+<div class="router-path" data-id="b-conf"><p class="path-if"><span class="port"></span>Confirmed by the source that owns it</p><p class="path-then">Draft the exact replacement copy, where it goes and the evidence</p></div>
+<div class="router-path" data-id="b-conflict"><p class="path-if"><span class="port"></span>Pending or sources disagree</p><p class="path-then">List it. No edit.</p></div>
+<div class="router-path" data-id="b-none"><p class="path-if"><span class="port"></span>No material change</p><p class="path-then">Nothing to do</p></div>
+</div></div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-lane" style="--n:2">
+<div class="wf-node is-person" data-id="p2"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="8" cy="5.2" r="2.8"/><path d="M2.8 14.5c.6-2.9 2.6-4.4 5.2-4.4s4.6 1.5 5.2 4.4"/></svg></span><span class="node-kind">Person</span></div><p class="node-title">I approve the edit</p><p class="node-detail">Nothing changes before this</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-writes" data-id="o2"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Writes</span></div><p class="node-title">Controlled edit</p><p class="node-detail">Browser compares the live document, changes only what was approved</p></div>
+</div>
+</div><div class="canvas-note" aria-live="polite" hidden></div></div>
+<p class="wf-label">The outcome</p><div class="case-grid">
+<p class="case-label">Leadership</p><div class="case-body"><p>A repeatable view of a multi-team launch without a separate reporting meeting.</p></div>
+<p class="case-label">Accuracy</p><div class="case-body"><p>The overview tracks the sources that own each fact, and the browser step checks the real document before changing it, not a copy from memory.</p></div>
+</div></section>
+<hr class="rule">
+<section class="wf" id="gifting">
+<p class="case-num">03 <span class="wf-status st-running">Running · weekdays at 8:30, Fridays at 11</span></p>
+<h2 class="case-title">An exception log for guest gifting that only speaks when something changed.</h2>
+<p class="wf-role"><span>My role</span>I designed the intake and reporting system. The gifting service itself is owned by Advancement and run by its coordinator.</p>
+<p>Every guest speaker visit runs through a short chain: a host request, stock confirmation, pickup or delivery, and handoff. It spans several owners and a service owner in Advancement who manages inventory and the guest experience.</p>
+<p>Two scheduled sweeps read the gifting project and report to one shared Reporting task. The design goal was signal over volume: no comment when nothing changed, one comment per material issue, and no edits to requests in progress.</p>
+<p class="wf-label">The complexity</p><div class="wf-problems">
+<div class="wf-problem"><p class="wf-problem-lead">Three stages, one record.</p><p>A request, a confirmed gift and a completed handoff need to be told apart to report accurately.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Timing is fixed by the visit.</p><p>Speaker details and pickup logistics need to be complete well before the guest arrives.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Reporting at the service level.</p><p>Inventory and demand decisions need clean weekly counts, not a manual tally.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Attention is a resource.</p><p>Updates only stay useful if they appear when something actually needs action.</p></div>
+</div>
+<p class="wf-label">How it decides <span class="wf-hint">Pick a case to trace its path</span></p>
+<div class="wf-canvas" data-flow>
+<div class="canvas-bar"><span class="canvas-name"><span class="canvas-dot"></span>Gifting exceptions</span><div class="flow-cases" role="group" aria-label="Follow a case">
+<button type="button" class="flow-case" data-path="t2 r2 q3 b-fq" data-kind="observed" data-note="On November 20 there was no activity and nothing outstanding. The sweep confirmed that and skipped the comment.">A quiet Friday</button>
+<button type="button" class="flow-case" data-path="t1 r1 q1 b-yes q2 b-imm o1" data-kind="illustrative" data-note="The weekday sweep flags it as urgent in one comment with the owner and next step, a day early instead of the morning of.">Speaker arrives tomorrow, no pickup set</button>
+<button type="button" class="flow-case" data-path="t1 r1 q1 b-yes q2 b-hand o1" data-kind="illustrative" data-note="The request is marked fulfilled but nothing shows the handoff. The log asks for the evidence instead of counting it as done.">Fulfillment without a handoff record</button>
+</div></div><div class="canvas-body">
+<div class="wf-lane" style="--n:2">
+<div class="wf-node is-trigger" data-id="t1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></span><span class="node-kind">Trigger</span></div><p class="node-title">Weekdays, 8:30 a.m.</p><p class="node-detail">Daily exception sweep</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads" data-id="r1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Reads</span></div><p class="node-title">Requests and follow-ups</p><p class="node-detail">Open and recently closed requests, subtasks, the last reporting comment</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-router" data-id="q1"><div class="router-head"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span><p class="router-q">Anything new or changed since the last comment?</p><span class="router-count">3 paths</span></div><div class="router-paths" style="--cols:3">
+<div class="router-path" data-id="b-no"><p class="path-if"><span class="port"></span>No</p><p class="path-then">Skip the comment</p></div>
+<div class="router-path" data-id="b-yes"><p class="path-if"><span class="port"></span>Yes</p><p class="path-then">Check it against the urgency rules</p></div>
+<div class="router-path" data-id="b-access"><p class="path-if"><span class="port"></span>Can&#x27;t read the project</p><p class="path-then">Report privately. Post nothing.</p></div>
+</div></div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-router" data-id="q2"><div class="router-head"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span><p class="router-q">Which exception is it?</p><span class="router-count">6 paths</span></div><div class="router-paths" style="--cols:3">
+<div class="router-path" data-id="b-ess"><p class="path-if"><span class="port"></span>Missing essentials</p><p class="path-then">Speaker, class or date incomplete</p></div>
+<div class="router-path" data-id="b-imm"><p class="path-if"><span class="port"></span>Visit is close, logistics open</p><p class="path-then">Flag as urgent with the owner</p></div>
+<div class="router-path" data-id="b-ack"><p class="path-if"><span class="port"></span>Acknowledgment missed</p><p class="path-then">Against the same-business-day standard</p></div>
+<div class="router-path" data-id="b-stale"><p class="path-if"><span class="port"></span>Follow-up stale, duplicated or unowned</p><p class="path-then">Name the owner and the next step</p></div>
+<div class="router-path" data-id="b-late"><p class="path-if"><span class="port"></span>Visit late or cancelled</p><p class="path-then">Update the log, not the request</p></div>
+<div class="router-path" data-id="b-hand"><p class="path-if"><span class="port"></span>Gift issued, handoff unproven</p><p class="path-then">Ask for the evidence</p></div>
+</div></div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-lane" style="--n:1">
+<div class="wf-node is-writes" data-id="o1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Writes</span></div><p class="node-title">One linked comment</p><p class="node-detail">Issue, owner, last action, next step</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-lane" style="--n:2">
+<div class="wf-node is-trigger" data-id="t2"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></span><span class="node-kind">Trigger</span></div><p class="node-title">Fridays, 11 a.m.</p><p class="node-detail">Weekly check-in</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads" data-id="r2"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Reads</span></div><p class="node-title">The past seven days</p><p class="node-detail">Plus anything outstanding, checked against the running log</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-router" data-id="q3"><div class="router-head"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span><p class="router-q">Any activity or unresolved issue this week?</p><span class="router-count">2 paths</span></div><div class="router-paths" style="--cols:2">
+<div class="router-path" data-id="b-fq"><p class="path-if"><span class="port"></span>None</p><p class="path-then">No weekly comment</p></div>
+<div class="router-path" data-id="b-fa"><p class="path-if"><span class="port"></span>Yes</p><p class="path-then">Requests and quantities issued counted separately; patterns, mismatches and decisions for the service owner</p></div>
+</div></div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-lane" style="--n:1">
+<div class="wf-node is-person" data-id="p1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="8" cy="5.2" r="2.8"/><path d="M2.8 14.5c.6-2.9 2.6-4.4 5.2-4.4s4.6 1.5 5.2 4.4"/></svg></span><span class="node-kind">Person</span></div><p class="node-title">Service owner</p><p class="node-detail">Feedback can change the format or pause the weekly comment</p></div>
+</div>
+</div><div class="canvas-note" aria-live="polite" hidden></div></div>
+<p class="wf-label">The outcome</p><div class="case-grid">
+<p class="case-label">For staff</p><div class="case-body"><p>One place to see what needs action, without extra data entry or edits to requests in progress.</p></div>
+<p class="case-label">For the service owner</p><div class="case-body"><p>A weekly view of data gaps, stock mismatches, substitutions and fulfillment friction, plus an on-demand report that counts visits, requests and packages separately so nothing gets double-counted.</p></div>
+</div></section>
+<hr class="rule">
+<section class="wf" id="editorial">
+<p class="case-num">04 <span class="wf-status st-proto">Prototype built · rules designed</span></p>
+<h2 class="case-title">Capacity planning for a writer serving three partner groups.</h2>
+<p class="wf-role"><span>My role</span>I designed this planning system for our staff writer. She and her editorial manager own the editorial work and every commitment in it.</p>
+<p>Our staff writer supports three partner groups: Advancement, marketing leadership and editorial management. Each brings strong story ideas and its own planning cadence, so the real work is allocating one person&#x27;s capacity across all three.</p>
+<p>I designed a planning system in Asana to support her: a Story Bank reconciled from a legacy spreadsheet, rules that route work in without rekeying, triage against real capacity, and decision-ready agendas for each standing meeting. She keeps ownership of every commitment.</p>
+<p class="wf-label">The complexity</p><div class="wf-problems">
+<div class="wf-problem"><p class="wf-problem-lead">Two systems of record.</p><p>A legacy spreadsheet and Asana both held stories, ideas and completed work.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Ideas and commitments need different tracks.</p><p>A promising idea and an assigned story call for different planning, so they need to be stored differently.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Meetings should open with decisions.</p><p>Three standing meetings each need a current view of the backlog before they start.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Decisions need to land in the plan.</p><p>What gets agreed in a meeting should update dates and assignments without retyping.</p></div>
+</div>
+<p class="wf-label">How it decides <span class="wf-hint">Pick a case to trace its path</span></p>
+<div class="wf-canvas" data-flow>
+<div class="canvas-bar"><span class="canvas-name"><span class="canvas-dot"></span>Editorial planning</span><div class="flow-cases" role="group" aria-label="Follow a case">
+<button type="button" class="flow-case" data-path="t1 q1 b-form r1 q2 b-covered" data-kind="illustrative" data-note="The coverage check finds the completed piece, so the answer is a link or a reuse, not a new assignment.">A request for a story we already ran</button>
+<button type="button" class="flow-case" data-path="t1 q1 b-form r1 q2 b-later q3 b-m1" data-kind="illustrative" data-note="The ask stays visible in the backlog and shows up on the next Advancement agenda as a decision, not a promise.">Interested, but not this quarter</button>
+<button type="button" class="flow-case" data-path="t1 q1 b-assigned r1 q2 b-fits" data-kind="illustrative" data-note="The assignment shows up in her planning view as the same task, with the same dates and comments. Nothing gets typed twice.">The manager assigns a feature</button>
+<button type="button" class="flow-case" data-path="q3 b-m3 p1 o1 p2 o2" data-kind="illustrative" data-note="Her notes become a proposed plan. Nothing changes in Asana until she approves it.">After the monthly meeting</button>
+</div></div><div class="canvas-body">
+<div class="wf-lane" style="--n:1">
+<div class="wf-node is-trigger" data-id="t1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></span><span class="node-kind">Trigger</span></div><p class="node-title">Request or idea arrives</p><p class="node-detail">From any of three partner groups</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-router" data-id="q1"><div class="router-head"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span><p class="router-q">How did it arrive?</p><span class="router-count">3 paths</span></div><div class="router-paths" style="--cols:3">
+<div class="router-path" data-id="b-form"><p class="path-if"><span class="port"></span>Formal intake form</p><p class="path-then">Added to the Story Bank for review</p></div>
+<div class="router-path" data-id="b-assigned"><p class="path-if"><span class="port"></span>Assigned by the editorial manager</p><p class="path-then">Same task appears in her planning view. No rekeying.</p></div>
+<div class="router-path" data-id="b-idea"><p class="path-if"><span class="port"></span>Her own idea, mid-quarter</p><p class="path-then">Captured as an idea, not a commitment</p></div>
+</div></div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-lane" style="--n:1">
+<div class="wf-node is-reads" data-id="r1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Reads</span></div><p class="node-title">Existing coverage</p><p class="node-detail">Work in progress, completed stories, reconciled spreadsheet records</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-router" data-id="q2"><div class="router-head"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span><p class="router-q">Triage: duplicate, priority, capacity</p><span class="router-count">4 paths</span></div><div class="router-paths" style="--cols:3">
+<div class="router-path" data-id="b-covered"><p class="path-if"><span class="port"></span>Already covered</p><p class="path-then">Link the existing story or reuse it</p></div>
+<div class="router-path" data-id="b-adv"><p class="path-if"><span class="port"></span>An Advancement ask</p><p class="path-then">Advancement&#x27;s point person ranks it</p></div>
+<div class="router-path" data-id="b-fits"><p class="path-if"><span class="port"></span>Fits priorities and capacity</p><p class="path-then">She confirms. It moves to Active.</p></div>
+<div class="router-path" data-id="b-later" style="grid-column:span 3"><p class="path-if"><span class="port"></span>Interest, but no room</p><p class="path-then">Backlog. Goes on the next agenda.</p></div>
+</div></div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-router" data-id="q3"><div class="router-head"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span><p class="router-q">Which meeting is next?</p><span class="router-count">3 paths</span></div><div class="router-paths" style="--cols:3">
+<div class="router-path" data-id="b-m1"><p class="path-if"><span class="port"></span>Weekly Advancement check-in</p><p class="path-then">The asks that need an answer, ranked, with a recommendation</p></div>
+<div class="router-path" data-id="b-m2"><p class="path-if"><span class="port"></span>Weekly with the editorial manager</p><p class="path-then">Deadlines, blocked drafts and capacity collisions she can resolve</p></div>
+<div class="router-path" data-id="b-m3"><p class="path-if"><span class="port"></span>Monthly with the CMO</p><p class="path-then">Only the items that need leadership judgment</p></div>
+</div></div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-lane" style="--n:4">
+<div class="wf-node is-person" data-id="p1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="8" cy="5.2" r="2.8"/><path d="M2.8 14.5c.6-2.9 2.6-4.4 5.2-4.4s4.6 1.5 5.2 4.4"/></svg></span><span class="node-kind">Person</span></div><p class="node-title">Writer shares notes</p><p class="node-detail">Meeting notes or a transcript</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-writes" data-id="o1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Writes</span></div><p class="node-title">Proposed plan</p><p class="node-detail">Decisions and actions matched to existing tasks</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-person" data-id="p2"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="8" cy="5.2" r="2.8"/><path d="M2.8 14.5c.6-2.9 2.6-4.4 5.2-4.4s4.6 1.5 5.2 4.4"/></svg></span><span class="node-kind">Person</span></div><p class="node-title">Writer approves</p><p class="node-detail">Approval is the write boundary</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-writes" data-id="o2"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Writes</span></div><p class="node-title">Asana updated</p><p class="node-detail">Dates, assignments, handoffs. Open questions go to the next agenda.</p></div>
+</div>
+</div><div class="canvas-note" aria-live="polite" hidden></div></div>
+<p class="wf-label">The outcome</p><div class="case-grid">
+<p class="case-label">Story Bank</p><div class="case-body"><p>Built a prototype with 27 records imported from the spreadsheet and classified as idea, linked to existing work or archived, with unclear matches flagged for her rather than guessed.</p></div>
+<p class="case-label">Routing</p><div class="case-body"><p>Two native Asana rules: one for formal intake, one for work already assigned to her. They&#x27;re kept separate so an idea never enters production by default.</p></div>
+<p class="case-label">Meetings</p><div class="case-body"><p>Three agenda templates built around the existing meeting cadence, so the system fits how partners already work.</p></div>
+</div></section>
+<hr class="rule">
+<section class="wf" id="onboarding">
+<p class="case-num">05 <span class="wf-status st-design">Master model built · automation designed</span></p>
+<h2 class="case-title">Onboarding as a system: one model, tailored per hire, watched at each milestone.</h2>
+<p class="wf-role"><span>My role</span>I audited every archived onboarding project and engineered the model and its automation for the organization. Onboarding itself is owned by Operations.</p>
+<p>Onboarding at Foster coordinates a manager, Operations, HR, IT and Facilities around one start date. I ran a scan of every archived onboarding project looking for automation opportunities, tasks that depend on one another, recurring sticking points, and ways the project setup itself (sections, columns, views) could better serve the process. From that I engineered a six-stage master model in Asana for Operations that accounts for all of it, with owners by role, dependencies only where they matter and clear completion criteria.</p>
+<p>I then designed how an agent would turn a short hire intake into a role-specific project and support each new hire through their first year, with Operations approving before anything is created.</p>
+<p class="wf-label">The complexity</p><div class="wf-problems">
+<div class="wf-problem"><p class="wf-problem-lead">Every role is different.</p><p>Staff, development, temporary and student hires need different subsets of the same process.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Requested and ready are different milestones.</p><p>An equipment order or access request is a step; a working login is the outcome.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Five partners, one start date.</p><p>HR, IT, Facilities, Operations and the manager each own part of a great first day.</p></div>
+<div class="wf-problem"><p class="wf-problem-lead">Start dates move.</p><p>Every dependent date should shift with it automatically.</p></div>
+</div>
+<p class="wf-label">How it decides <span class="wf-hint">Pick a case to trace its path</span></p>
+<div class="wf-canvas" data-flow>
+<div class="canvas-bar"><span class="canvas-name"><span class="canvas-dot"></span>Onboarding</span><div class="flow-cases" role="group" aria-label="Follow a case">
+<button type="button" class="flow-case" data-path="t1 r1 q1 b-no p1 o1" data-kind="illustrative" data-note="Tasks meant for permanent staff are proposed for exclusion, and Operations confirms before the project exists.">A student hire</button>
+<button type="button" class="flow-case" data-path="t2 q2 b-block" data-kind="illustrative" data-note="The order cleared the handoff step, but day one checks whether the device actually works. It doesn&#x27;t, so it goes to Operations.">Laptop ordered, can&#x27;t sign in</button>
+<button type="button" class="flow-case" data-path="t2 q2 b-move" data-kind="illustrative" data-note="Remaining dates shift from the new start date inside the same project. No second project, no stale reminders.">The start date slips a week</button>
+</div></div><div class="canvas-body">
+<div class="wf-lane" style="--n:2">
+<div class="wf-node is-trigger" data-id="t1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></span><span class="node-kind">Trigger</span></div><p class="node-title">Hire intake</p><p class="node-detail">Confirmed start date and role</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads" data-id="r1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Reads</span></div><p class="node-title">Master model</p><p class="node-detail">Six stages, owners by role, built from every archived project</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-router" data-id="q1"><div class="router-head"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span><p class="router-q">For each template task: does it apply?</p><span class="router-count">3 paths</span></div><div class="router-paths" style="--cols:3">
+<div class="router-path" data-id="b-yes"><p class="path-if"><span class="port"></span>Applies</p><p class="path-then">Keep it, assign the role owner, date it from the start date</p></div>
+<div class="router-path" data-id="b-no"><p class="path-if"><span class="port"></span>Doesn&#x27;t apply</p><p class="path-then">Propose excluding it</p></div>
+<div class="router-path" data-id="b-unsure"><p class="path-if"><span class="port"></span>Unsure</p><p class="path-then">Ask Operations</p></div>
+</div></div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-lane" style="--n:2">
+<div class="wf-node is-person" data-id="p1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><circle cx="8" cy="5.2" r="2.8"/><path d="M2.8 14.5c.6-2.9 2.6-4.4 5.2-4.4s4.6 1.5 5.2 4.4"/></svg></span><span class="node-kind">Person</span></div><p class="node-title">Operations reviews</p><p class="node-detail">Revisions loop back to the draft</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-writes" data-id="o1"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Writes</span></div><p class="node-title">Private project</p><p class="node-detail">Checked for owners, dates and access before sharing</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-lane" style="--n:1">
+<div class="wf-node is-trigger" data-id="t2"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></span><span class="node-kind">Trigger</span></div><p class="node-title">Each milestone</p><p class="node-detail">Before day one through the first year</p></div>
+</div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-router" data-id="q2"><div class="router-head"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span><p class="router-q">Where does this hire stand?</p><span class="router-count">4 paths</span></div><div class="router-paths" style="--cols:3">
+<div class="router-path" data-id="b-ready"><p class="path-if"><span class="port"></span>Ready</p><p class="path-then">Advance to the next milestone</p></div>
+<div class="router-path" data-id="b-owner"><p class="path-if"><span class="port"></span>Needs owner action</p><p class="path-then">Route it to the owner</p></div>
+<div class="router-path" data-id="b-block"><p class="path-if"><span class="port"></span>Blocked</p><p class="path-then">Escalate to Operations</p></div>
+<div class="router-path" data-id="b-move" style="grid-column:span 3"><p class="path-if"><span class="port"></span>Start date moved</p><p class="path-then">Recalculate remaining dates. Same project, no duplicate.</p></div>
+</div></div>
+</div><div class="canvas-note" aria-live="polite" hidden></div></div>
+<p class="wf-label">The outcome</p><div class="case-grid">
+<p class="case-label">Built</p><div class="case-body"><p>The six-stage master model, from an audit of every archived onboarding project: sections and columns set up to mirror the process, owners by role, connected tasks, and completion criteria that separate a request from a verified outcome.</p></div>
+<p class="case-label">Designed</p><div class="case-body"><p>The intake, tailoring and milestone sweeps. HR, IT and Facilities keep responsibility for verification, access and equipment; Asana tracks readiness.</p></div>
+</div></section>
+
+    <hr class="rule">
+    <p class="closing">The same habits run through my own builds: write the rules down, let the system do the repetitive part, and keep a person at the decisions. See <a href="ai-systems.html">AI systems</a> for the wider program, or the <a href="mower.html">Mower Ledger</a> for the method at home.</p>
+  </main>
+</div>
+<script>
+document.querySelectorAll('[data-flow]').forEach(function(flow){
+  var cases=flow.querySelectorAll('.flow-case'), note=flow.querySelector('.canvas-note');
+  var items=flow.querySelectorAll('[data-id]'), body=flow.querySelector('.canvas-body');
+  function clear(){
+    flow.classList.remove('is-tracing');
+    flow.querySelectorAll('.is-lit').forEach(function(el){el.classList.remove('is-lit');el.style.removeProperty('--d');});
+    cases.forEach(function(b){b.setAttribute('aria-pressed','false');});
+    note.hidden=true;
+  }
+  function lit(el){return el && (el.classList.contains('is-lit') || !!el.querySelector('.is-lit'));}
+  cases.forEach(function(btn){
+    btn.setAttribute('aria-pressed','false');
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      clear(); if(on) return;
+      var ids=btn.dataset.path.split(' ');
+      ids.forEach(function(id,n){
+        var el=flow.querySelector('[data-id="'+id+'"]');
+        if(el){el.classList.add('is-lit');el.style.setProperty('--d',(n*70)+'ms');}
+      });
+      flow.querySelectorAll('.wf-link').forEach(function(l){
+        if(lit(l.previousElementSibling)&&lit(l.nextElementSibling)){l.classList.add('is-lit');l.style.setProperty('--d',getComputedStyle(l.nextElementSibling).getPropertyValue('--d'));}
+      });
+      body.querySelectorAll(':scope > .wf-down').forEach(function(l){
+        if(lit(l.previousElementSibling)&&lit(l.nextElementSibling)) l.classList.add('is-lit');
+      });
+      flow.classList.add('is-tracing');
+      btn.setAttribute('aria-pressed','true');
+      var tag=btn.dataset.kind==='observed'?'Observed':'Illustrative';
+      note.innerHTML='<span class="note-tag note-'+btn.dataset.kind+'">'+tag+'</span>';
+      var t=document.createElement('p'); t.textContent=btn.dataset.note; note.appendChild(t);
+      note.hidden=false;
+    });
+  });
+});
+</script>
+</body>
+</html>
