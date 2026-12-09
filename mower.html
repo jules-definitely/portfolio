@@ -29,7 +29,7 @@
       <a href="content.html">content</a>
       <a href="ai-systems.html">ai systems</a>
       <a href="workflows.html">agentic workflows</a>
-      <span class="nav-group">self-initiated</span>
+      <span class="nav-group">Useful and Cool</span>
       <a href="mower.html" class="active">mower ledger</a>
       <a href="homebase.html">home base</a>
       <a href="civics.html">civics app</a>
@@ -48,13 +48,13 @@
     <a href="content.html">content</a>
     <a href="ai-systems.html">ai systems</a>
     <a href="workflows.html">agentic workflows</a>
-    <span class="nav-group">self-initiated</span>
+    <span class="nav-group">Useful and Cool</span>
     <a href="mower.html" class="active">mower ledger</a>
     <a href="homebase.html">home base</a>
     <a href="civics.html">civics app</a>
     </div>
 
-    <p class="eyebrow">Personal build · Live</p>
+    <p class="eyebrow">Useful and Cool · Live web application</p>
     <h1>Granular inventory and work logging for a one-person mower restoration hobby, down to the cost of each part.</h1>
     <p class="lede">My husband has a very white-collar job and a very blue-collar hobby. When restoring his vintage Mustang stopped scratching the itch, he found something more niche: buying tired Honda walk-behind mowers, bringing them back, and selling them on. Mower Ledger tracks every mower, every part and every sale, and says exactly what each one made.</p>
     <p>I built it as a surprise and kept developing it as he used it. It took me through a real product end to end: a cost model, a database secured at the row level, a sharing feature drawn in code, and a public demo that runs on the same codebase as the live app.</p>
@@ -126,16 +126,16 @@
     <hr class="rule">
 
     <h2>How it's built</h2>
-    <p>Everything runs on free plans, with costs flagged before anything is added. The app is a single HTML file of plain JavaScript with no build step, which keeps it fast to change and easy to reason about.</p>
+    <p>Everything runs on free plans, with costs flagged before anything is added. The app uses plain JavaScript with a separate, testable logic engine and no build step, keeping the architecture straightforward.</p>
     <div class="case-grid">
       <p class="case-label">AI-assisted development</p>
-      <div class="case-body"><p>Claude supported the original prototype, design and implementation. ChatGPT supports the ongoing product planning, repository review and development workflow.</p></div>
+      <div class="case-body"><p>I direct product requirements, design and release decisions, using Claude Code for implementation and ChatGPT for product planning and independent technical review.</p></div>
 
       <p class="case-label">Data model</p>
       <div class="case-body"><p>Mowers, parts and expenses live as JSON documents in one Supabase Postgres table, keyed by collection, behind a small data layer of my own. New fields ship without database migrations, and realtime subscriptions keep two phones in sync.</p></div>
 
       <p class="case-label">Security</p>
-      <div class="case-body"><p>Row-level security checks every read and write against an allow list through a database function, so access is enforced by Postgres itself, not just hidden in the interface. The key in the app is a publishable one, safe to ship.</p></div>
+      <div class="case-body"><p>Account-scoped database policies and private photo storage enforce access at the data layer. Isolation is tested in a separate staging environment.</p></div>
 
       <p class="case-label">Sign-in</p>
       <div class="case-body"><p>Google sign-in through Supabase Auth: one tap, no new password. If the signal drops at the shed, the app retries instead of signing him out.</p></div>
@@ -150,13 +150,13 @@
       <div class="case-body"><p>The demo is the real app with its database layer swapped for an in-memory one, seeded with 11 sample mowers. It can never touch real data, and every feature I ship appears in it automatically.</p></div>
 
       <p class="case-label">Backups and export</p>
-      <div class="case-body"><p>Users can download a CSV backup of their records at any time. Backups are optional and initiated by the user, rather than scheduled automatically.</p></div>
+      <div class="case-body"><p>Users can export their records as CSV. I also established an operational backup process covering database records and photos, with a rehearsed recovery workflow in isolated staging.</p></div>
 
       <p class="case-label">Testing</p>
-      <div class="case-body"><p>Each change runs in a headless browser with Playwright against a fake backend and the demo: clicking through the flows, checking for errors and screenshotting every screen before it goes live.</p></div>
+      <div class="case-body"><p>Testing includes browser flows, automated business-logic regression tests, database isolation checks and recovery rehearsals. Application releases and production database changes are reviewed separately.</p></div>
 
       <p class="case-label">GitHub and Vercel</p>
-      <div class="case-body"><p>Version control and hosting. Every push redeploys the live app in about a minute.</p></div>
+      <div class="case-body"><p>Version control and hosting. Changes are reviewed through pull requests before release.</p></div>
     </div>
 
     <hr class="rule">
@@ -196,7 +196,7 @@
     </div>
 
     <h2>From prototype to production</h2>
-    <p>As the product matured, I moved beyond the original prototype to a version-controlled development workflow. I use separate spaces for proprietary product strategy and technical implementation, with an emphasis on maintainability, controlled releases and continuity across AI tools. The app is in private use while I prepare for a wider release.</p>
+    <p>As the product matured, I moved beyond the original prototype to a version-controlled development workflow. I use separate spaces for proprietary product strategy and technical implementation, with an emphasis on maintainability, controlled releases and continuity across AI tools. The app is in private use while I prepare for a wider release. The latest foundation work strengthens financial record handling, data recovery and release controls. Further database activation, external beta preparation and mobile distribution are separate milestones.</p>
 
     <p class="textlinks"><a href="https://mower-ledger.vercel.app/demo" target="_blank" rel="noopener">Try the demo</a><a href="https://mower-ledger.vercel.app" target="_blank" rel="noopener">Open the live app (private, sign-in required)</a></p>
 
