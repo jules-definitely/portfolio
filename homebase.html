@@ -60,17 +60,32 @@
     <p><strong>It holds your intentions without holding them against you.</strong></p>
     <p class="textlinks"><a href="https://home-base-seven-ruddy.vercel.app/demo" target="_blank" rel="noopener">Explore the live demo with sample data</a></p>
 
-    <div class="shots">
-      <figure><img src="img/homebase-r1-walk.jpg?v=2" alt="The walk logging screen in the demo: 1.4 miles in oversized type, a date tuning scale, a mileage knob and incline keys with their burn." loading="lazy"><figcaption>Tactile logging</figcaption></figure>
-      <figure><img src="img/homebase-r1-timeline.jpg?v=2" alt="The scrollable routine timeline showing rows of activity dots and threads, with a legend distinguishing recorded states." loading="lazy"><figcaption>Routine timeline</figcaption></figure>
-      <figure><img src="img/homebase-r1-trends.jpg?v=2" alt="The Trends screen with a soft salmon weekly cover, oversized issue number and concentric mileage rings." loading="lazy"><figcaption>Editorial archive</figcaption></figure>
-    </div>
-
     <hr class="rule">
 
     <h2>The problem</h2>
     <p>For two years, the record of my daily routines lived in a spreadsheet, a notes app and my head. Discipline wasn't the issue. Remembering what I'd done, understanding my patterns and knowing what needed my attention were.</p>
     <p>Most trackers start with a target and measure the distance between you and it. I wanted something that respected the standards I set for myself without imposing its own. The spreadsheet became the foundation for a mobile-first personal app that I now use daily.</p>
+
+    <h2>Explore the product</h2>
+    <p>Browse the current demo screens and the decisions behind them. These are illustrative views with sample data; the interactive demo is linked above.</p>
+    <div class="carousel" data-carousel aria-label="Explore Homebase features">
+      <div class="car-head"><span class="car-count" aria-live="polite">1 / 6</span><button type="button" class="car-btn" data-dir="-1" aria-label="Previous feature">&#8249;</button><button type="button" class="car-btn" data-dir="1" aria-label="Next feature">&#8250;</button></div>
+      <div class="car-track" tabindex="0" aria-label="Homebase features, scroll sideways">
+        <article class="slide"><figure><img src="img/homebase-r1-today.jpg?v=2" alt="The current Today screen with a summary of daily routines." loading="lazy"></figure><div class="slide-copy"><h3>Today, without the clutter</h3><p>A personal headline, routines that matter now and a compact overview of the day. The interface keeps the whole picture accessible without putting every control on the first screen.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-r1-timeline.jpg?v=2" alt="A scrollable timeline of routine history, showing recorded states." loading="lazy"></figure><div class="slide-copy"><h3>A timeline of real life</h3><p>The routine timeline makes patterns visible across days, while distinguishing what was logged from what was planned. Looking back doesn't rewrite the past when a schedule changes.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-r1-today-summary.jpg?v=2" alt="A compact Today overview with completed and pending routines." loading="lazy"></figure><div class="slide-copy"><h3>Just enough detail</h3><p>Completed activity stays available in a summary instead of competing with the next thing to do. Personalization grows from actual routines, not an elaborate setup ritual.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-r1-walk.jpg?v=2" alt="A walking log with a distance control and incline keys." loading="lazy"></figure><div class="slide-copy"><h3>Logging as an instrument</h3><p>The walking log uses tactile controls for distance and incline, with direct numeric entry when precision matters. The design makes a frequent task quick without turning it into a form.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-r1-log.jpg?v=2" alt="An activity log with a date dial." loading="lazy"></figure><div class="slide-copy"><h3>A date you can adjust</h3><p>A shared date control supports back-dated entries and quick corrections. An activity is recorded when it's confirmed; a planned day is not mistaken for a completed one.</p></div></article>
+        <article class="slide"><figure><img src="img/homebase-r1-trends.jpg?v=2" alt="The Trends view with an editorial cover and activity visualization." loading="lazy"></figure><div class="slide-copy"><h3>An editorial record</h3><p>Weekly covers and longer-term patterns turn the archive into something worth revisiting. Comparisons wait for enough data and take pauses and historical schedules into account.</p></div></article>
+      </div>
+    </div>
+    <script>
+    document.querySelectorAll('[data-carousel]').forEach(function(c){var tr=c.querySelector('.car-track'),sl=tr.querySelectorAll('.slide'),ct=c.querySelector('.car-count'),bs=c.querySelectorAll('.car-btn');
+      function idx(){var x=tr.scrollLeft,best=0,d=1e9;sl.forEach(function(s,i){var dd=Math.abs(s.offsetLeft-tr.offsetLeft-x);if(dd<d){d=dd;best=i;}});return best;}
+      function upd(){var i=idx();ct.textContent=(i+1)+' / '+sl.length;bs[0].disabled=i===0;bs[1].disabled=i===sl.length-1;}
+      bs.forEach(function(b){b.addEventListener('click',function(){var i=Math.max(0,Math.min(sl.length-1,idx()+(+b.dataset.dir)));tr.scrollTo({left:sl[i].offsetLeft-tr.offsetLeft,behavior:'smooth'});});});
+      tr.addEventListener('scroll',function(){clearTimeout(tr._t);tr._t=setTimeout(upd,60);});upd();});
+    </script>
 
     <h2>The product</h2>
     <div class="case-grid">
@@ -81,12 +96,7 @@
       <p class="case-label">Trends</p>
       <div class="case-body"><p>Weekly editorial covers, monthly mileage rings and activity patterns turn records into an archive. Comparisons wait for sufficient data. Dated schedule history distinguishes past expectations from current plans, and paused days are excluded from accountability counts.</p></div>
       <p class="case-label">Logging</p>
-      <div class="case-body"><p>Physical instrument-inspired controls make logging deliberate and quick: a date scale, a mileage knob with direct numeric entry, and incline controls. Guided movement sequences provide another way to interact without repeatedly touching the phone.</p></div>
-    </div>
-
-    <div class="shots" style="grid-template-columns:repeat(2,minmax(0,1fr));max-width:500px">
-      <figure><img src="img/homebase-r1-today-summary.jpg?v=2" alt="The Today screen in the demo: the Home day headline, then routine keys with three done and three waiting, including one scheduled dose waiting to be confirmed." loading="lazy"><figcaption>Progressive disclosure</figcaption></figure>
-      <figure><img src="img/homebase-r1-log.jpg?v=2" alt="An activity logging screen with a circular date dial and direct date shortcuts." loading="lazy"><figcaption>Consistent logging controls</figcaption></figure>
+      <div class="case-body"><p>Physical instrument-inspired controls make logging deliberate and quick: a date scale, a mileage knob with direct numeric entry, and incline controls.</p></div>
     </div>
 
     <hr class="rule">
