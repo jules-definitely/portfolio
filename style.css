@@ -587,5 +587,5 @@ p{max-width:640px;margin-bottom:16px;color:#2b2a28;}
 .slide h3{font-size:15px;font-weight:500;margin:2px 0 8px;}
 .slide p{font-size:14px;line-height:1.55;color:#2b2a28;}
 @media (max-width:640px){.slide{grid-template-columns:55% minmax(0,1fr);gap:12px;}.slide p{font-size:13px;}.slide h3{font-size:14px;}}
-.car-credit{font-size:11px;line-height:1.5;color:var(--graphite);margin:10px 0 0;}
+.car-credit{font-size:11px;line-height:1.5;color:var(--graphite);margin:10px 0 28px;}
 .car-credit a{color:inherit;}
