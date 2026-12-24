@@ -57,7 +57,7 @@
     <p class="eyebrow">AI systems · Agentic workflows</p>
     <h1>Five workflows I designed for Foster's marketing team, and how each one decides.</h1>
     <p class="lede">Complex organizations run on handoffs between teams. I design the systems that carry them, so resourcing stays visible, partners stay aligned and people spend their time on judgment and craft.</p>
-    <p>Each sample shows what starts the workflow, what it reads, where it branches and where a person makes the call. Every system is built to be owned by the team that runs the work. Two are running, one was handed over, one is a prototype and one is a working model with its automation still on paper. Names are replaced with roles.</p>
+    <p>Each sample shows what starts the workflow, what it reads, where it branches and where a person makes the call. Every system is built to be owned by the team that runs the work. Three are running, one was handed over and one is a prototype. Names are replaced with roles.</p>
 
     <hr class="rule">
 
@@ -88,10 +88,10 @@
         <p><span>Result</span>27 records sorted as ideas, linked work or archive.</p>
       </div>
       <div class="wf-row">
-        <div><a class="wf-row-name" href="#onboarding">Onboarding</a><span class="wf-status st-design">Model built</span></div>
+        <div><a class="wf-row-name" href="#onboarding">Onboarding</a><span class="wf-status st-running">Running</span></div>
         <p><span>Problem</span>Five partners work toward one start date, and it can move.</p>
-        <p><span>System</span>A six-stage model, from an audit of every archived project.</p>
-        <p><span>Result</span>The model is built in Asana. Its automation is designed, not yet built.</p>
+        <p><span>System</span>A six-stage model, and an agent that watches each milestone.</p>
+        <p><span>Result</span>Partners outside Asana, such as UW HR, get the updates they need.</p>
       </div>
     </div>
 
@@ -109,7 +109,7 @@
       <li><strong>Report before writing.</strong> New systems start read-only. Changes come after a person approves them.</li>
       <li><strong>Verify after every change.</strong> The agent re-reads what it changed and checks whether someone else already did the work.</li>
       <li><strong>Protect attention.</strong> One reminder at a checkpoint, then a private escalation. Runs with nothing new stay silent.</li>
-      <li><strong>People own commitments.</strong> Budgets, promises to other teams and anything sent outside Foster go back to a person.</li>
+      <li><strong>People own commitments.</strong> Budgets, promises to other teams and commitments outside Foster go back to a person.</li>
       <li><strong>Report coverage honestly.</strong> An incomplete scan says what it missed and keeps the last good checkpoint.</li>
     </ul>
     <div class="kind-legend">
@@ -366,11 +366,12 @@
 </div></section>
 <hr class="rule">
 <section class="wf" id="onboarding">
-<p class="case-num">05 <span class="wf-status st-design">Master model built · automation designed</span></p>
+<p class="case-num">05 <span class="wf-status st-running">Running · per-hire tailoring designed</span></p>
 <h2 class="case-title">Onboarding as a system: one model, tailored per hire, watched at each milestone.</h2>
 <p class="wf-role"><span>My role</span>I audited every archived onboarding project and engineered the model and its automation for the organization. Onboarding itself is owned by Operations.</p>
 <p>Onboarding at Foster coordinates a manager, Operations, HR, IT and Facilities around one start date. I ran a scan of every archived onboarding project looking for automation opportunities, tasks that depend on one another, recurring sticking points, and ways the project setup itself (sections, columns, views) could better serve the process. From that I engineered a six-stage master model in Asana for Operations that accounts for all of it, with owners by role, dependencies only where they matter and clear completion criteria.</p>
-<p>I then designed how an agent would turn a short hire intake into a role-specific project and support each new hire through their first year, with Operations approving before anything is created.</p>
+<p>Asana's own automations move the work along inside the project. An agent scans for milestones and sends summaries and updates to partners who aren't in our Asana, such as UW HR, or who need more detail.</p>
+<p>The next piece is designed: an agent that turns a short hire intake into a role-specific project, with Operations approving before anything is created.</p>
 <p class="wf-label">The complexity</p><div class="wf-problems">
 <div class="wf-problem"><p class="wf-problem-lead">Every role is different.</p><p>Staff, development, temporary and student hires need different subsets of the same process.</p></div>
 <div class="wf-problem"><p class="wf-problem-lead">Requested and ready are different milestones.</p><p>An equipment order or access request is a step; a working login is the outcome.</p></div>
@@ -412,10 +413,15 @@
 <div class="router-path" data-id="b-block"><p class="path-if"><span class="port"></span>Blocked</p><p class="path-then">Escalate to Operations</p></div>
 <div class="router-path" data-id="b-move" style="grid-column:span 3"><p class="path-if"><span class="port"></span>Start date moved</p><p class="path-then">Recalculate remaining dates. Same project, no duplicate.</p></div>
 </div></div>
+<div class="wf-down" aria-hidden="true"></div>
+<div class="wf-lane" style="--n:1">
+<div class="wf-node is-writes" data-id="o2"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Writes</span></div><p class="node-title">Partner update</p><p class="node-detail">A summary for people outside our Asana, such as UW HR</p></div>
+</div>
 </div><div class="canvas-note" aria-live="polite" hidden></div></div>
 <p class="wf-label">The outcome</p><div class="case-grid">
+<p class="case-label">Running</p><div class="case-body"><p>Asana workflow automations inside the project, and an agent that scans for milestones and keeps outside partners such as UW HR up to date without adding them to our system.</p></div>
 <p class="case-label">Built</p><div class="case-body"><p>The six-stage master model, from an audit of every archived onboarding project: sections and columns set up to mirror the process, owners by role, connected tasks, and completion criteria that separate a request from a verified outcome.</p></div>
-<p class="case-label">Designed</p><div class="case-body"><p>The intake, tailoring and milestone sweeps. HR, IT and Facilities keep responsibility for verification, access and equipment; Asana tracks readiness.</p></div>
+<p class="case-label">Designed</p><div class="case-body"><p>The intake and per-hire tailoring. HR, IT and Facilities keep responsibility for verification, access and equipment; Asana tracks readiness.</p></div>
 </div></section>
 
     <hr class="rule">
