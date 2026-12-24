@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Julia Weikel | Homebase</title>
-<meta name="description" content="Homebase is a private personal planning and reflection app, designed around individual rhythms, tactile interactions and an honest record of everyday life.">
+<title>Julia Weikel | everyoften</title>
+<meta name="description" content="A personal dashboard for the routines I'd rather not leave to memory, built on a schedule engine that knows the difference between planned, done and unknown.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Julia Weikel | Homebase">
-<meta property="og:description" content="Homebase is a private personal planning and reflection app, designed around individual rhythms, tactile interactions and an honest record of everyday life.">
+<meta property="og:title" content="Julia Weikel | everyoften">
+<meta property="og:description" content="A personal dashboard for the routines I'd rather not leave to memory, built on a schedule engine that knows the difference between planned, done and unknown.">
 <meta property="og:url" content="https://juliaweikel.fyi/homebase.html">
-<link rel="stylesheet" href="style.css?v=20261126b">
+<link rel="stylesheet" href="style.css?v=20261224a">
 </head>
-<body>
+<body class="has-band">
 <div class="shell">
   <aside class="sidebar">
     <div>
@@ -31,7 +31,7 @@
       <a href="workflows.html">agentic workflows</a>
       <span class="nav-group">Useful and Cool</span>
       <a href="mower.html">mower ledger</a>
-      <a href="homebase.html" class="active">homebase</a>
+      <a href="homebase.html" class="active">everyoften</a>
       <a href="civics.html">civics app</a>
       </nav>
     </div>
@@ -50,88 +50,219 @@
     <a href="workflows.html">agentic workflows</a>
     <span class="nav-group">Useful and Cool</span>
     <a href="mower.html">mower ledger</a>
-    <a href="homebase.html" class="active">homebase</a>
+    <a href="homebase.html" class="active">everyoften</a>
     <a href="civics.html">civics app</a>
     </div>
 
-    <p class="eyebrow">Useful and Cool · Live web application</p>
-    <h1>A little more intentional.</h1>
-    <p class="lede">Homebase is a beautiful, private space for becoming more intentional about your life. It recognizes the things you do, the effort you make, the things you hope for and the reality that life sometimes gets in the way.</p>
-    <p><strong>It holds your intentions without holding them against you.</strong></p>
-    <p class="textlinks"><a href="https://home-base-seven-ruddy.vercel.app/demo" target="_blank" rel="noopener">Explore the live demo with sample data</a></p>
+    <p class="eyebrow">Useful and Cool · In daily use</p>
+    <h1>A home for the routines I'd rather not leave to memory.</h1>
+    <p class="lede">Walking at my desk, skincare, hair, vitamins, the plants, the chores that come round every week or two. For two years the record of all of it lived in a spreadsheet, a notes app and my head. EveryOften puts it in one place I can read at a glance and log in a tap.</p>
+    <p>It looks simple on purpose. Underneath is a small scheduling engine that has to know what “every three days” means after a skipped week, a time change or a second phone, and has to be honest about what it doesn't know.</p>
 
-    <hr class="rule">
+    <p class="textlinks"><a href="https://home-base-seven-ruddy.vercel.app/demo" target="_blank" rel="noopener">Try the demo, with a sample year</a></p>
+
+    <section class="band" data-reel data-clips aria-label="EveryOften screens">
+      <div class="reel" tabindex="0" role="group" aria-label="Screens, scroll sideways">
+        <figure><img class="screen" src="img/everyoften-today.jpg?v=1" width="900" height="1951" alt="The Today screen: a salmon header reading Home today, a calendar line with Pottery class at 3pm and Book club at 7:30pm, and Scheduled, 1 of 5 done. Below, Vitamin D, Laundry, Room refresh and Photos, then steps 6,240, exercise 52 minutes and a two-week timeline of routines."><figcaption>Today, and the two weeks around it</figcaption></figure>
+        <figure><video class="screen" src="img/everyoften-dial.mp4?v=2" poster="img/everyoften-dial.jpg?v=2" width="786" height="1704" muted loop playsinline preload="none" aria-label="Screen recording: tapping Walking opens Log a walk. A rotary dial turns under a salmon arc to 1.4 miles while the large number, the calorie estimates for three inclines and the Log button update."></video><figcaption>A walk, logged by turning a dial</figcaption></figure>
+        <figure><img class="screen" src="img/everyoften-systems.jpg?v=1" width="900" height="1951" alt="My systems: eleven routines, each with its own rhythm, such as Walking on Monday, Wednesday and Friday, Reading every 3 days, Stretching 4 in 7 days and Laundry on Wednesday and Sunday." loading="lazy"><figcaption>Every routine keeps its own rhythm</figcaption></figure>
+        <figure><video class="screen" src="img/everyoften-trends.mp4?v=2" poster="img/everyoften-trends.jpg?v=2" width="786" height="1704" muted loop playsinline preload="none" aria-label="Screen recording: Trends opens on week No. 49, A gentle week, three walks on the pad, then scrolls to The year in miles, twelve rings around 233 miles, and to patterns such as Laundry has drifted from Sundays to Mondays."></video><figcaption>The year in miles, one ring a month</figcaption></figure>
+        <figure><img class="screen" src="img/everyoften-day.jpg?v=1" width="900" height="1951" alt="What kind of day? on salmon, with four choices: Office day, Home, ticked as the usual Wednesday, Vacation and Out of office, both of which pause reminders." loading="lazy"><figcaption>The headline is also a switch</figcaption></figure>
+        <figure><img class="screen" src="img/everyoften-poster.jpg?v=1" width="900" height="1951" alt="A salmon monthly poster: a large 4, Miles in December, above a grid of ten routines by thirty-one days with the first few squares filled, and an oval cameo of a black cat." loading="lazy"><figcaption>A poster for every month</figcaption></figure>
+      </div>
+      <div class="band-foot"><p>Recorded from the app's demo, with sample data.</p><div class="ctrl"><button type="button" data-motion hidden aria-label="Pause clips"><i aria-hidden="true"></i></button><button type="button" data-dir="-1" aria-label="Previous screens">&#8592;</button><button type="button" data-dir="1" aria-label="Next screens">&#8594;</button></div></div>
+    </section>
 
     <h2>The problem</h2>
-    <p>For two years, the record of my daily routines lived in a spreadsheet, a notes app and my head. Discipline wasn't the issue. Remembering what I'd done, understanding my patterns and knowing what needed my attention were.</p>
-    <p>Most trackers start with a target and measure the distance between you and it. I wanted something that respected the standards I set for myself without imposing its own. The spreadsheet became the foundation for a mobile-first personal app that I now use daily.</p>
-
-    <h2>Explore the product</h2>
-    <p>Browse the current demo screens and the decisions behind them. These are illustrative views with sample data; the interactive demo is linked above.</p>
-    <div class="carousel" data-carousel aria-label="Explore Homebase features">
-      <div class="car-head"><span class="car-count" aria-live="polite">1 / 7</span><button type="button" class="car-btn" data-dir="-1" aria-label="Previous feature">&#8249;</button><button type="button" class="car-btn" data-dir="1" aria-label="Next feature">&#8250;</button></div>
-      <div class="car-track" tabindex="0" aria-label="Homebase features, scroll sideways">
-        <article class="slide"><figure><img src="img/homebase-r1-today.jpg?v=2" alt="The current Today screen with a summary of daily routines." loading="lazy"></figure><div class="slide-copy"><h3>Today, without the clutter</h3><p>A personal headline, routines that matter now and a compact overview of the day. The interface keeps the whole picture accessible without putting every control on the first screen.</p></div></article>
-        <article class="slide"><figure><img src="img/homebase-r1-timeline.jpg?v=2" alt="A scrollable timeline of routine history, showing recorded states." loading="lazy"></figure><div class="slide-copy"><h3>A timeline of real life</h3><p>The routine timeline makes patterns visible across days, while distinguishing what was logged from what was planned. Looking back doesn't rewrite the past when a schedule changes.</p></div></article>
-        <article class="slide"><figure><img src="img/homebase-r1-today-summary.jpg?v=2" alt="A compact Today overview with completed and pending routines." loading="lazy"></figure><div class="slide-copy"><h3>Just enough detail</h3><p>Completed activity stays available in a summary instead of competing with the next thing to do. Personalization grows from actual routines, not an elaborate setup ritual.</p></div></article>
-        <article class="slide"><figure><video autoplay muted loop playsinline preload="metadata" poster="img/p01-walk-dial-poster-923.webp" width="786" height="1704" aria-label="Screen recording: tapping the walk routine opens a log sheet, and a rotary dial is turned to one mile while the distance, steps and burn update"><source src="img/p01-walk-dial.mp4" type="video/mp4"><source src="img/p01-walk-dial.webm" type="video/webm"></video></figure><div class="slide-copy"><h3>Logging as an instrument</h3><p>The walking log uses tactile controls for distance and incline, with direct numeric entry when precision matters. The design makes a frequent task quick without turning it into a form.</p></div></article>
-        <article class="slide"><figure><img src="img/homebase-r1-log.jpg?v=2" alt="An activity log with a date dial." loading="lazy"></figure><div class="slide-copy"><h3>A date you can adjust</h3><p>A shared date control supports back-dated entries and quick corrections. An activity is recorded when it's confirmed; a planned day is not mistaken for a completed one.</p></div></article>
-        <article class="slide"><figure><img src="img/homebase-r1-trends.jpg?v=2" alt="The Trends view with an editorial cover and activity visualization." loading="lazy"></figure><div class="slide-copy"><h3>An editorial record</h3><p>Weekly covers and longer-term patterns turn the archive into something worth revisiting. Comparisons wait for enough data and take pauses and historical schedules into account.</p></div></article>
-        <article class="slide"><figure><video autoplay muted loop playsinline preload="metadata" poster="img/p01-4-poster-923.webp" width="786" height="1704" aria-label="Screen recording: logging a walk passes the day&rsquo;s step goal, and a quick match cut of painted portraits and cats lands on a celebration card: You&rsquo;re really doing it." aria-describedby="hb-credit"><source src="img/p01-4-v2.mp4" type="video/mp4"><source src="img/p01-4.webm" type="video/webm"></video></figure><div class="slide-copy"><h3>A small reward</h3><p>When a commitment lands, like passing the day&rsquo;s step goal, a quick match cut of public-domain portraits and cats plays and lands on one line: You&rsquo;re really doing it.</p></div></article>
-      </div>
-    </div>
-    <p class="car-credit" id="hb-credit">Celebration portraits are public-domain paintings via Wikimedia Commons; <i>Pavonia</i> photo by Jean-Pierre Dalb&eacute;ra, CC BY 2.0, cropped. <a href="https://usefuland.cool/credits/" target="_blank" rel="noopener">Full credits</a></p>
-    <script>
-    document.querySelectorAll('[data-carousel]').forEach(function(c){var tr=c.querySelector('.car-track'),sl=tr.querySelectorAll('.slide'),ct=c.querySelector('.car-count'),bs=c.querySelectorAll('.car-btn');
-      function idx(){var x=tr.scrollLeft,best=0,d=1e9;sl.forEach(function(s,i){var dd=Math.abs(s.offsetLeft-tr.offsetLeft-x);if(dd<d){d=dd;best=i;}});return best;}
-      function upd(){var i=idx();ct.textContent=(i+1)+' / '+sl.length;bs[0].disabled=i===0;bs[1].disabled=i===sl.length-1;}
-      bs.forEach(function(b){b.addEventListener('click',function(){var i=Math.max(0,Math.min(sl.length-1,idx()+(+b.dataset.dir)));tr.scrollTo({left:sl[i].offsetLeft-tr.offsetLeft,behavior:'smooth'});});});
-      tr.addEventListener('scroll',function(){clearTimeout(tr._t);tr._t=setTimeout(upd,60);});upd();});
-    </script>
-
-    <h2>The product</h2>
-    <div class="case-grid">
-      <p class="case-label">Today</p>
-      <div class="case-body"><p>A personal day headline, tactile routine keys and an independently scrollable six-week grid. Switch between today's relevant routines and the broader timeline; completed activities remain visible in an expandable summary.</p></div>
-      <p class="case-label">Reminders</p>
-      <div class="case-body"><p>Each routine has its own rhythm, with flexible recurrence, timing preferences and the ability to pause, archive or restore it. See what's ready and what's coming up, log an activity or set it aside. To-dos and a dedicated focus timer help make room for the things that matter.</p></div>
-      <p class="case-label">Trends</p>
-      <div class="case-body"><p>Weekly editorial covers, monthly mileage rings and activity patterns turn records into an archive. Comparisons wait for sufficient data. Dated schedule history distinguishes past expectations from current plans, and paused days are excluded from accountability counts.</p></div>
-      <p class="case-label">Logging</p>
-      <div class="case-body"><p>Physical instrument-inspired controls make logging deliberate and quick: a date scale, a mileage knob with direct numeric entry, and incline controls.</p></div>
-    </div>
-
-    <hr class="rule">
-
-    <h2>One house, three voices.</h2>
-    <p>I developed the creative brief around fashion editorial, Braun industrial design and modernist information graphics. The ambition was for Homebase to feel like a personal possession rather than a software product: precise, tactile, understated and quietly rewarding.</p>
+    <p>Discipline was never the issue. Memory was. I keep these routines without much negotiation; what slips is the tally. Was that two nights this week or three? When did the plants last get water?</p>
     <ul class="perspective">
-      <li><strong>Editorial, for feeling.</strong> Oversized typography, mastheads, confident compositions and restrained language give the day and its reflections their own identity.</li>
-      <li><strong>Instruments, for doing.</strong> Lamp keys, tuning scales, knobs and rocker controls make interactions feel tangible, with direct-input alternatives where precision matters.</li>
-      <li><strong>Graphics, for understanding.</strong> Dots, threads, rings and two-tone graphics make patterns visible. Shape communicates status rather than relying on color alone.</li>
+      <li><strong>The spreadsheet did math, not overview.</strong> About 300 days of walks, with formulas I'd built myself, but it couldn't show me a week at a glance.</li>
+      <li><strong>Trackers treat a quiet day as a failure.</strong> Not every day is a walking day. The tool should know that rather than nag.</li>
+      <li><strong>Most apps have one idea of “often.”</strong> Daily, with a streak. Real routines come in several shapes, and the shape changes what “due” means.</li>
     </ul>
-    <p>The signature Salmon edition combines warm paper, near-black ink and a soft salmon accent. Schibsted Grotesk and IBM Plex Mono create a hierarchy that moves between editorial expression and precise information. A shared token system provides the foundation for future curated color editions.</p>
 
     <hr class="rule">
 
-    <h2>Designed to respect the record</h2>
-    <p>Privacy and data integrity are part of the product experience, not an afterthought. A planned activity is not a completed one. Estimated records are distinguished from confirmed entries, scheduled doses require explicit confirmation, and missing history is not interpreted as failure.</p>
-    <p>Homebase runs as a private web app with account-scoped Supabase storage. Full JSON and activity CSV exports give me access to my own records. The public demo uses sample data rather than exposing my personal history.</p>
+    <section class="moment" data-clips>
+      <div>
+        <h3>“Every so often” is six different rules</h3>
+        <p>Daily, on certain weekdays, every few days, a number of times in any seven days, monthly, or no schedule at all. They sound alike and behave differently the first time life gets in the way.</p>
+        <p>Switching a routine's rule shows the next dates before anything is saved, and says in a sentence what happens if a day goes by.</p>
+      </div>
+      <figure class="moment-screen"><video class="screen" src="img/everyoften-rhythm.mp4?v=2" poster="img/everyoften-rhythm.jpg?v=2" width="786" height="1704" muted loop playsinline preload="none" aria-label="Screen recording: editing Water the plants. Choosing Every few days, Days of the week, Times in any 7 days and Monthly in turn changes the controls, the next dates and the sentence explaining the rule."></video><div class="ctrl"><button type="button" data-motion hidden aria-label="Pause clips"><i aria-hidden="true"></i></button></div></figure>
+    </section>
 
-    <h2>How I built it</h2>
-    <div class="case-grid">
-      <p class="case-label">Product &amp; creative direction</p>
-      <div class="case-body"><p>I defined the product philosophy, interaction principles, feature priorities and creative direction. I evaluated distinct design concepts and combined their strongest elements into one cohesive system, maintaining a structured build bank for future development.</p></div>
-      <p class="case-label">AI-assisted development</p>
-      <div class="case-body"><p>I used ChatGPT as a product and strategy partner and Claude Code for design exploration, implementation and technical review. Development followed staged checkpoints, with previews and acceptance criteria before production changes.</p></div>
-      <p class="case-label">Engineering &amp; release</p>
-      <div class="case-body"><p>GitHub, Vercel and Supabase support versioned development and deployment. Development includes automated regression checks, iPhone acceptance testing, independent technical review and data backups. Save confirmation, retry safeguards and historical record preservation are treated as product requirements.</p></div>
+    <section class="exhibit" data-lab hidden aria-labelledby="lab-h">
+      <h3 id="lab-h">Try it: one history, three rules</h3>
+      <p>Tap any day up to today to log it or take it back. Then switch the rule and watch the same history mean something else. This runs the app's own scheduling code.</p>
+      <div class="lab-rules" role="group" aria-label="Schedule rule">
+        <button type="button" data-rule="rolling" aria-pressed="true">Every 3 days</button>
+        <button type="button" data-rule="weekdays" aria-pressed="false">Mon, Wed, Fri</button>
+        <button type="button" data-rule="window" aria-pressed="false">3 in any 7 days</button>
+      </div>
+      <div class="lab-body">
+        <div><div class="lab-week" aria-hidden="true"><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span></div><div class="lab-grid"></div></div>
+        <div><p class="lab-say" role="status"></p><p class="lab-note"></p></div>
+      </div>
+    </section>
+
+    <section class="moment flip" data-clips>
+      <div>
+        <h3>A schedule is not a record</h3>
+        <p>An early version logged fixed-day routines by itself. It was convenient, and it was wrong: the app was claiming something it couldn't know. Now a scheduled dose waits with a dashed outline until I confirm it, and only then does it count.</p>
+        <p>That rule runs through everything, from the timeline to the totals to the spreadsheet you can export.</p>
+      </div>
+      <figure class="moment-screen"><video class="screen" src="img/everyoften-confirm.mp4?v=2" poster="img/everyoften-confirm.jpg?v=2" width="786" height="1704" muted loop playsinline preload="none" aria-label="Screen recording: Vitamin D has a dashed outline on Today. Tapping it opens Monday 30 November, Scheduled, not confirmed. After tapping Confirm, it leaves the list and a message reads Confirmed Mon 30’s dose, with Undo."></video><div class="ctrl"><button type="button" data-motion hidden aria-label="Pause clips"><i aria-hidden="true"></i></button></div></figure>
+    </section>
+
+    <section class="exhibit" aria-labelledby="st-h">
+      <h3 id="st-h">Seven things a day can be</h3>
+      <p>Each has its own shape, so nothing depends on seeing color. Only one of them counts toward a total.</p>
+      <ul class="states">
+        <li class="is-done"><i class="mk" aria-hidden="true"></i><strong>Done</strong><span>I logged it, or confirmed it.</span><em>Counts</em></li>
+        <li class="is-unconf"><i class="mk" aria-hidden="true"></i><strong>Scheduled, not confirmed</strong><span>The day came and it was on the schedule. Nobody has said it happened.</span><em>Doesn’t</em></li>
+        <li class="is-est"><i class="mk" aria-hidden="true"></i><strong>Estimated</strong><span>Filled in afterwards from my usual pattern, and labelled that way for good.</span><em>Kept apart</em></li>
+        <li class="is-ready"><i class="mk" aria-hidden="true"></i><strong>Ready</strong><span>Today is a good day for it.</span><em>Doesn’t</em></li>
+        <li class="is-sched"><i class="mk" aria-hidden="true"></i><strong>On the schedule</strong><span>A future date fixed by the calendar.</span><em>Doesn’t</em></li>
+        <li class="is-proj"><i class="mk" aria-hidden="true"></i><strong>Projected</strong><span>A future date that will move if the one before it does.</span><em>Doesn’t</em></li>
+        <li class=""><i class="mk" aria-hidden="true"></i><strong>Nothing logged</strong><span>Unknown. It isn’t a zero, and it isn’t a miss.</span><em>Unknown</em></li>
+      </ul>
+    </section>
+
+    <section class="moment" data-clips>
+      <div>
+        <h3>A small reward, if I ask for one</h3>
+        <p>Pass 5,000 steps on the pad and a match cut can play: public-domain portraits of women and cats, eyes aligned, cutting faster until one face stays.</p>
+        <p>It's off unless I choose Milestones, and it plays once for each milestone. There are no streaks to lose, and nothing turns red. Celebration should feel like a wink, not a contract.</p>
+        <p class="credit">Portraits by Sargent, Whistler, Leighton and others, public domain. <em>Pavonia</em> photo by Jean-Pierre Dalbéra, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a>, cropped. <a href="https://usefuland.cool/credits/" target="_blank" rel="noopener">Full credits</a></p>
+      </div>
+      <figure class="moment-screen"><video class="screen" src="img/everyoften-party.mp4?v=2" poster="img/everyoften-party.jpg?v=2" width="786" height="1704" muted loop playsinline preload="none" aria-label="Screen recording: logging 1.4 miles, then a match cut of painted portraits of women and cats that lands on one woman’s face with the words All set, above 5,000 steps, 7,260 on the pad today."></video><div class="ctrl"><button type="button" data-motion hidden aria-label="Pause clips"><i aria-hidden="true"></i></button></div></figure>
+    </section>
+
+    <hr class="rule">
+
+    <h2>Under the hood</h2>
+    <p>One page and one engine, in plain JavaScript, with no framework and nothing to compile. Small enough to reason about, and strict about where decisions are made.</p>
+    <div class="figures">
+      <p><strong>376</strong>automated checks on the engine alone</p>
+      <p><strong>6</strong>kinds of schedule, one set of rules</p>
+      <p><strong>1</strong>database table, private to its owner</p>
+      <p><strong>0</strong>frameworks or build steps in the web app</p>
     </div>
-    <h2>From personal need to broader utility</h2>
-    <p>The next stage is to make the product adaptable to different lives without requiring everyone to configure a system from scratch. External beta preparation and mobile distribution are planned; the web application is already in personal use.</p>
-    <p class="closing">Homebase is in daily personal use and continues to evolve. The measure of success is whether it helps me live my life, rather than giving me another thing to manage.</p>
+    <div class="wf-canvas">
+<div class="canvas-bar"><span class="canvas-name"><span class="canvas-dot"></span>How a tap becomes a record</span></div><div class="canvas-body">
+<p class="wf-label">Logging</p>
+<div class="wf-lane">
+<div class="wf-node is-person"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5.2" r="2.8"/><path d="M2.8 14.5c.6-2.9 2.6-4.4 5.2-4.4s4.6 1.5 5.2 4.4"/></svg></span><span class="node-kind">Person</span></div><p class="node-title">I tap Log</p><p class="node-detail">In the web app or the iPhone app. Both run the same page.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-decides"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span></div><p class="node-title">The engine</p><p class="node-detail">Works out dates, schedules and what counts. It can’t touch the screen or the network, so it can be tested alone.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Checks</span></div><p class="node-title">Still current?</p><p class="node-detail">Each save names the version it started from. If another device got there first, it re-reads and reapplies.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-writes"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Writes</span></div><p class="node-title">One private table</p><p class="node-detail">Postgres checks the owner on every row, on every read and write.</p></div>
+</div>
+<p class="wf-label">Steps and exercise</p>
+<div class="wf-lane">
+<div class="wf-node is-trigger"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></span><span class="node-kind">Trigger</span></div><p class="node-title">An Apple Shortcut</p><p class="node-detail">Sends the day’s two totals from Health.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Checks</span></div><p class="node-title">A private endpoint</p><p class="node-detail">Accepts that one kind of record and nothing else.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-writes"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Writes</span></div><p class="node-title">One line on Today</p><p class="node-detail">Shown as plain numbers. The app only reads them.</p></div>
+</div>
+<p class="wf-label">Calendar</p>
+<div class="wf-lane">
+<div class="wf-node is-trigger"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></span><span class="node-kind">Trigger</span></div><p class="node-title">Today opens</p><p class="node-detail">Asks for the day’s events.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Reads</span></div><p class="node-title">A small server function</p><p class="node-detail">Holds the private feed address so the browser never sees it, and answers only me.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-writes"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Shows</span></div><p class="node-title">One line on Today</p><p class="node-detail">Read-only, with an × to hide it.</p></div>
+</div>
+</div></div>
+
+    <section class="exhibit" aria-labelledby="era-h">
+      <h3 id="era-h">Change the plan without rewriting the past</h3>
+      <p>When I change a routine's schedule, the new plan starts today. Every earlier day keeps the plan it had, so October is never judged by December's rules. An example, for reading:</p>
+      <div class="eras">
+        <div class="era unknown"><p><strong>Before October 28</strong>Plan not recorded. The app says so instead of guessing.</p></div>
+        <div class="era"><p><strong>From October 28</strong>Every 3 days</p></div>
+        <div class="era now"><p><strong>From November 20 on</strong>Monday, Wednesday, Friday</p></div>
+      </div>
+    </section>
+
+    <h2>The hard parts</h2>
+    <div class="case-grid">
+      <p class="case-label">Two phones, one day</p>
+      <div class="case-body"><p>If a walk is logged on two devices at once, both survive. A save only goes through if nobody else has written since it was read; otherwise the app reads again, reapplies the change and retries, up to five times. Each entry has its own ID, so a retry after a dropped connection can't count twice.</p></div>
+
+      <p class="case-label">What day is it?</p>
+      <div class="case-body"><p>“Three days later” breaks if you count in hours, because twice a year a day has 23 or 25 of them. Dates are counted as local calendar days, and the checks cover clock changes, month ends, leap years and New Year.</p></div>
+
+      <p class="case-label">Old tabs</p>
+      <div class="case-body"><p>A page left open for a week is an old version of the app. Each account records the oldest version allowed to write to it, and anything older stops saving and asks for a reload instead of quietly damaging newer records.</p></div>
+
+      <p class="case-label">Leaving, and coming back</p>
+      <div class="case-body"><p>Everything exports as a full backup plus a spreadsheet that marks each entry confirmed, scheduled or estimated. Restoring shows what would change before it changes anything, and never deletes.</p></div>
+
+      <p class="case-label">Walking uphill</p>
+      <div class="case-body"><p>The calorie estimate uses the American College of Sports Medicine walking equation, with the incline worked out from the measured height of each prop under the pad: 6.13% and 9.22%. It's labelled an estimate, and it's optional.</p></div>
+
+      <p class="case-label">Shipping safely</p>
+      <div class="case-body"><p>Larger features ship switched off and are turned on separately. Browser tests run the real page against a stand-in database, including two devices disagreeing, so testing never touches my own records.</p></div>
+    </div>
+
+    <hr class="rule">
+
+    <h2>Engagement and push integrations <span class="wip">Concept study</span></h2>
+    <p>The app should reach past the screen only when I ask it to. The first study is a share for Lock in. When I start a session, an optional Let someone know link makes a small animated image and a message, such as Locked in for 45 minutes, back around 3:35 PM, and hands both to the phone's own share sheet. I pick the app and the person. The app sends nothing, keeps no record of the share and never offers it on its own.</p>
+    <div class="shots" style="max-width:560px">
+      <figure><picture><source srcset="img/homebase-share-timer.jpg?v=1" media="(prefers-reduced-motion: reduce)"><img src="img/homebase-share-timer.gif?v=1" alt="An animated square on off-white: Locked in, a wind-up dial whose salmon sector winds to 45 of 60 minutes and the hand settles. Underneath, 45 min, and Back around 3:35 PM." loading="lazy" width="480" height="480"></picture><figcaption>Timer, 45 minutes</figcaption></figure>
+      <figure><picture><source srcset="img/homebase-share-gauge.jpg?v=1" media="(prefers-reduced-motion: reduce)"><img src="img/homebase-share-gauge.gif?v=1" alt="An animated square on near-black: Locked in, 3 hr, above a radio-dial scale from 3:00 to 5:30 where a salmon pointer travels from Now to the return time. Underneath, Back around 5:50 PM." loading="lazy" width="480" height="480"></picture><figcaption>Gauge, a long session</figcaption></figure>
+      <figure><picture><source srcset="img/homebase-share-open.jpg?v=1" media="(prefers-reduced-motion: reduce)"><img src="img/homebase-share-open.gif?v=1" alt="An animated square on off-white: Locked in, a clock dial with no numbers whose hand sweeps a pale salmon wedge, and the words For a while, with no return time." loading="lazy" width="480" height="480"></picture><figcaption>Open-ended, no return time</figcaption></figure>
+    </div>
+    <ul class="perspective">
+      <li><strong>About time, never the activity:</strong> the image says how long and when I'll be free, not what I'm doing. The same two pictures work for a chore, a long work block or a walk, and nothing private leaks. The task name is off by default and never offered for health routines.</li>
+      <li><strong>Moves at once, then rests:</strong> the first frame is the finished picture, so an app that shows only one frame still says everything. Then it winds, plays three times and stops. Endless motion in someone else's chat is tiring.</li>
+      <li><strong>Made on the phone:</strong> no contacts, no accounts for the other person, no live tracking and no server. The message repeats everything the image shows, so it works as the description and the fallback.</li>
+    </ul>
+    <p>None of this is built yet. A real iPhone test, into iMessage and WhatsApp, decides whether the web share sheet is enough or the app needs a native one. A Home Screen widget and push reminders aren't built either, and they'll be held to the same rule: useful when I look, quiet when I don't.</p>
+
+    <hr class="rule">
+
+    <h2>Design direction</h2>
+    <p>Edited like a magazine, operated like an instrument. The headline does the talking, and the controls feel like something you'd turn by hand.</p>
+    <ul class="perspective">
+      <li><strong>One color:</strong> salmon, with warm black and off-white. It marks today and what's ready. I tried a serif and a cream palette first; it looked like a lifestyle catalog.</li>
+      <li><strong>Two typefaces:</strong> Schibsted Grotesk, heavy and tight, for headlines and names. IBM Plex Mono for dates and readings, the way a gauge would print them.</li>
+      <li><strong>Dials where turning makes sense:</strong> I tried the home screen as a ring of concentric tracks. It looked like an instrument and told me nothing at a glance. So the overview became a plain timeline, and turning moved to logging, where it feels more deliberate than picking from a list.</li>
+      <li><strong>Built for one hand:</strong> Systems, Today, Trends and Add sit in words under the thumb. Icons alone kept me guessing.</li>
+      <li><strong>Words that don't scold:</strong> ready, not overdue. Not now, not dismiss. The language is part of the design.</li>
+      <li><strong>A little strangeness:</strong> Victorian cameos turn up on the monthly poster and the app icon, where a white cat has one blue eye and one gold.</li>
+    </ul>
+    <img class="app-icon" src="img/everyoften-icon.jpg?v=1" width="240" height="240" alt="The EveryOften app icon: a salmon square with an oval cameo of a fluffy white cat with one blue eye and one gold eye." loading="lazy">
+
+    <hr class="rule">
+
+    <h2>How it's built</h2>
+    <p>I direct the product and AI does the volume. Costs get flagged before anything is added.</p>
+    <div class="case-grid">
+      <p class="case-label">Claude and Codex</p>
+      <div class="case-body"><p>Two AI tools with separate jobs that review each other's work. Claude takes release infrastructure, saving and account safety; Codex takes interface and onboarding. They share a written spec, a handoff file and a set of rules, and nothing goes live without my approval.</p></div>
+
+      <p class="case-label">Supabase</p>
+      <div class="case-body"><p>Sign-in and the Postgres database. Row-level security means the database itself refuses anyone else's request, whatever the interface does.</p></div>
+
+      <p class="case-label">Vercel and GitHub</p>
+      <div class="case-body"><p>Every change is reviewed on its own preview before it reaches the live app.</p></div>
+
+      <p class="case-label">Capacitor and TestFlight</p>
+      <div class="case-body"><p>The iPhone app wraps the same page in a native shell. It's compiled on GitHub's Mac machines, which saved buying a new one, and it reaches my phone through TestFlight.</p></div>
+    </div>
+
+    <p class="closing">The same method as Mower Ledger and the civics app: find the real problem under the stated one, write the rules down precisely, and make the everyday version of it a pleasure to use.</p>
 
   </main>
 </div>
+<script src="showcase.js?v=1" defer></script>
+<script src="everyoften-lab.js?v=1" defer></script>
 </body>
 </html>
