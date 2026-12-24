@@ -736,3 +736,14 @@ button.lab-day:hover{background:rgba(33,27,25,.05);}
 .cut-list mark{font-weight:600;margin-left:-4px;}
 .cut-list span{font-family:'Inter',sans-serif;font-size:13px;color:var(--graphite);text-align:right;flex-shrink:0;}
 .exhibit .cut-note{margin:0;}
+
+/* at-a-glance index on the workflows page */
+.wf-index{max-width:880px;border-bottom:1px solid var(--line);}
+.wf-row{display:grid;grid-template-columns:1.05fr 1.2fr 1.2fr 1.2fr;gap:8px 24px;padding:18px 0;border-top:1px solid var(--line);}
+.wf-row p{font-size:13.5px;line-height:1.5;color:#2b2a28;margin:0;max-width:none;}
+.wf-row p span{display:block;font-size:11px;letter-spacing:.07em;text-transform:uppercase;color:var(--graphite);margin-bottom:4px;}
+.wf-row-name{display:inline-block;font-family:'Inter Tight',sans-serif;font-weight:500;font-size:15.5px;line-height:1.3;border-bottom:1px solid var(--brick);transition:color .2s ease;}
+.wf-row-name:hover{color:var(--brick);}
+.wf-row .wf-status{display:table;margin:10px 0 0;}
+@media (max-width:1100px){.wf-row{grid-template-columns:1fr 1fr;}}
+@media (max-width:600px){.wf-row{grid-template-columns:1fr;gap:10px;}.wf-row .wf-status{display:inline-block;margin:0 0 0 10px;}}
