@@ -3,16 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Julia Weikel | mower ledger</title>
-<meta name="description" content="An inventory and profit system for a one-man Honda mower flipping operation, built around one idea: a part isn't a cost until it goes into a mower.">
+<title>Julia Weikel | throttlelog</title>
+<meta name="description" content="Inventory, repairs and profit for one-person small-engine resellers, built on a cost model that follows every part from the shelf to the sale.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Julia Weikel | mower ledger">
-<meta property="og:description" content="An inventory and profit system for a one-man Honda mower flipping operation, built around one idea: a part isn't a cost until it goes into a mower.">
+<meta property="og:title" content="Julia Weikel | throttlelog">
+<meta property="og:description" content="Inventory, repairs and profit for one-person small-engine resellers, built on a cost model that follows every part from the shelf to the sale.">
 <meta property="og:url" content="https://juliaweikel.fyi/mower.html">
-<link rel="stylesheet" href="style.css?v=20261224a">
+<link rel="stylesheet" href="style.css?v=20261224b">
 </head>
-<body>
+<body class="has-band">
 <div class="shell">
   <aside class="sidebar">
     <div>
@@ -30,7 +30,7 @@
       <a href="ai-systems.html">ai systems</a>
       <a href="workflows.html">agentic workflows</a>
       <span class="nav-group">Useful and Cool</span>
-      <a href="mower.html" class="active">mower ledger</a>
+      <a href="mower.html" class="active">throttlelog</a>
       <a href="homebase.html">everyoften</a>
       <a href="civics.html">civics app</a>
       </nav>
@@ -49,160 +49,196 @@
     <a href="ai-systems.html">ai systems</a>
     <a href="workflows.html">agentic workflows</a>
     <span class="nav-group">Useful and Cool</span>
-    <a href="mower.html" class="active">mower ledger</a>
+    <a href="mower.html" class="active">throttlelog</a>
     <a href="homebase.html">everyoften</a>
     <a href="civics.html">civics app</a>
     </div>
 
     <p class="eyebrow">Useful and Cool · Live web application</p>
-    <h1>Granular inventory and work logging for a one-person mower restoration hobby, down to the cost of each part.</h1>
-    <p class="lede">My husband has a very white-collar job and a very blue-collar hobby. When restoring his vintage Mustang stopped scratching the itch, he found something more niche: buying tired Honda walk-behind mowers, bringing them back, and selling them on. Mower Ledger tracks every mower, every part and every sale, and says exactly what each one made.</p>
-    <p>I built it as a surprise and kept developing it as he used it. It took me through a real product end to end: a cost model, a database secured at the row level, a sharing feature drawn in code, and a public demo that runs on the same codebase as the live app.</p>
-    <p class="textlinks"><a href="https://mower-ledger.vercel.app/demo" target="_blank" rel="noopener">Try the demo, with sample mowers</a></p>
+    <h1>Every machine's real cost, down to the last air filter.</h1>
+    <p class="lede">My husband has a very white-collar job and a very blue-collar hobby. When restoring his vintage Mustang stopped scratching the itch, he found something more niche: buying tired Honda mowers, bringing them back and selling them on. ThrottleLog tracks every machine, every part and every sale, and says exactly what each one made.</p>
+    <p>I built it as a surprise. It took me through a whole product end to end: a cost model, a database that enforces its own rules, a share card drawn in code, and a public demo that runs the same page as the live app.</p>
 
-    <div class="shots">
-      <figure><video style="display:block;width:100%;height:auto;aspect-ratio:780/1688;object-fit:contain;background:#fff" src="img/mower-home.mp4?v=8" poster="img/mower-home.jpg?v=8" autoplay muted loop playsinline preload="metadata" aria-label="The home screen: the tagline Every mower, from first pull to final sale, profit on sold mowers of +$2,114.90, sales $3,280, 5 mowers on hand and $387 tied up, a recent-sales ticker scrolling past sales with their profit in green, and a two-by-two grid of mowers shown as hand-drawn doodles with small tilted price tags, each labeled with its model and what was paid and asked."></video><figcaption>Profit first, recent sales rolling by</figcaption></figure>
-      <figure><img src="img/mower-mower.jpg?v=8" alt="An HRX217 page: a hand-drawn doodle of the mower in place of a photo, the model number set large, In the shop, purchased Oct 30 on OfferUp, 2nd HRX217 of 2 with a link to the first and its +$361.95 profit, and an amber button pinned at the bottom reading Check off: Carb issue." loading="lazy"><figcaption>One page per mower</figcaption></figure>
-      <figure><img src="img/mower-parts.jpg?v=8" alt="The Parts page: a pegboard of hand-drawn tools gently swaying above the title, then $158.05 on hand across 33 pieces, $301 spent and $142.95 charged to mowers, then air filters at $4.25 each with 17 on hand and 3 used." loading="lazy"><figcaption>Parts, costed per piece</figcaption></figure>
-    </div>
+    <p class="textlinks"><a href="https://throttlelog.app/demo" target="_blank" rel="noopener">Try the demo, with sample machines</a></p>
 
-    <hr class="rule">
+    <section class="band" data-reel data-clips aria-label="ThrottleLog screens">
+      <div class="reel" tabindex="0" role="group" aria-label="Screens, scroll sideways">
+        <figure><video class="screen" src="img/throttlelog-home.mp4?v=1" poster="img/throttlelog-home.jpg?v=1" width="786" height="1704" muted loop playsinline preload="none" aria-label="Screen recording: the lineup, with profit on sold machines of +$2,246.90, sales of $3,490 and a ticker of recent sales. Tapping Sold filters the grid to sold machines, each with its price tag and profit."></video><figcaption>Profit first, recent sales rolling by</figcaption></figure>
+        <figure><img class="screen" src="img/throttlelog-machine.jpg?v=1" width="900" height="1951" alt="A listed mower’s page: a line drawing with a $380 price tag, the model HRS216 set large, 2nd HRS216 of 2 with a link to the first and its +$305.75 profit, purchase price $70, and a Mark sold button." loading="lazy"><figcaption>One page per machine</figcaption></figure>
+        <figure><img class="screen" src="img/throttlelog-parts.jpg?v=1" width="900" height="1951" alt="The Parts page: a pegboard of drawn tools, $150.65 on hand across 31 pieces, $301 spent, $150.35 used on mowers, then air filters at $4.25 per piece with 17 on hand and 3 used." loading="lazy"><figcaption>Parts, costed per piece</figcaption></figure>
+        <figure><video class="screen" src="img/throttlelog-books.mp4?v=1" poster="img/throttlelog-books.jpg?v=1" width="786" height="1704" muted loop playsinline preload="none" aria-label="Screen recording: The Books. Sales $3,490, mowers bought $1,645, inventory $301 and other expenses $259 leave net cash of +$1,285, with $961.90 still holding. It scrolls to profit by month, averages, and profit by kind and by model."></video><figcaption>The books, then what they mean</figcaption></figure>
+        <figure><img class="screen" src="img/throttlelog-sale.jpg?v=1" width="900" height="1951" alt="A sold ride-on mower: sold for $1,150, minus the $400 purchase price and $134.60 in parts and expenses, for a profit of +$615.40." loading="lazy"><figcaption>What one sale really made</figcaption></figure>
+        <figure><img class="screen" src="img/throttlelog-records.jpg?v=1" width="900" height="1951" alt="Records, 7 sold so far: biggest profit +$615.40 for the H5518 and best return 411% for an HRX217, under counts of the most common needs and the parts used most." loading="lazy"><figcaption>Records, once there's a season</figcaption></figure>
+      </div>
+      <div class="band-foot"><p>Recorded from the app's demo, with sample data.</p><div class="ctrl"><button type="button" data-motion hidden aria-label="Pause clips"><i aria-hidden="true"></i></button><button type="button" data-dir="-1" aria-label="Previous screens">&#8592;</button><button type="button" data-dir="1" aria-label="Next screens">&#8594;</button></div></div>
+    </section>
 
     <h2>The problem</h2>
-    <p>He knew what each one made, but only in his head. Parts come from Honda in bulk, 20 air filters at a time, so the true cost of any single repair was spread across packs, receipts and memory.</p>
+    <p>He knew what each one made, but only in his head. Parts come in bulk, 20 air filters at a time, so the true cost of any single repair was spread across packs, receipts and memory. It looked like a notes problem. It's a cost-allocation problem.</p>
     <ul class="perspective">
-      <li><strong>Bulk buying hides the real cost.</strong> An $85 pack of filters isn't the cost of any one mower, so per-mower profit was always an estimate.</li>
-      <li><strong>Reseller apps are built for something else.</strong> The category tracks items bought and sold as-is. None are built around repairing an item with stock bought in bulk.</li>
-      <li><strong>The whole picture lived nowhere.</strong> What went into each mower, what's still on the shelf, and whether the hobby pays for itself.</li>
+      <li><strong>Bulk buying hides the real cost.</strong> An $85 pack of filters isn't the cost of any one mower, so profit per mower was always an estimate.</li>
+      <li><strong>Reseller apps are built for something else.</strong> The category tracks items bought and sold as they are, not items repaired from a shelf of parts.</li>
+      <li><strong>The whole picture lived nowhere.</strong> What went into each machine, what's still on the shelf, and whether the hobby pays for itself.</li>
     </ul>
 
-    <h2>The core idea</h2>
-    <p>This looked like a notes problem but is really a cost-allocation problem. Bulk parts are inventory, an asset on a shelf, with a per-piece cost: $85 for 20 filters is $4.25 each. The moment a job uses one, $4.25 is charged to that mower and the shelf count drops by one. Profit per mower becomes exact without anyone doing math, and unused stock never makes a sale look worse than it was.</p>
+    <hr class="rule">
+
+    <section class="moment" data-clips>
+      <div>
+        <h3>The work log is the cost log</h3>
+        <p>When a machine comes in, he taps what it needs. Checking an item off logs the work, so nothing gets written down twice.</p>
+        <p>If the job used a part, it asks where the part came from: the shelf, bought for this job, or already on hand. Here a $4.25 filter leaves the shelf and the mower's total goes from $65 to $69.25. Nobody does any math.</p>
+      </div>
+      <figure class="moment-screen"><video class="screen" src="img/throttlelog-check.mp4?v=1" poster="img/throttlelog-check.jpg?v=1" width="786" height="1704" muted loop playsinline preload="none" aria-label="Screen recording: on an HRB217 page with a total of $65, tapping Needs air filter opens Check off. From inventory shows Air filter, 17 available, $4.25 each. After Check it off, the total reads $69.25 and two jobs are left."></video><div class="ctrl"><button type="button" data-motion hidden aria-label="Pause clips"><i aria-hidden="true"></i></button></div></figure>
+    </section>
+
+    <section class="exhibit" data-pack hidden aria-labelledby="pack-h">
+      <h3 id="pack-h">Try it: where does $85 go?</h3>
+      <p>A $65 mower and an $85 pack of 20 filters, both just bought. Use a few filters, then sell the mower for $240. The totals come from the app's own money code.</p>
+      <div class="lab-rules">
+        <button type="button" data-do="use">Use a filter</button>
+        <button type="button" data-do="back">Put one back</button>
+        <button type="button" data-do="sell" aria-pressed="false">Sold for $240</button>
+      </div>
+      <div class="pack-cols">
+        <div><h4>The shelf</h4><div class="pack-grid" aria-hidden="true"></div><dl data-col="shelf"></dl></div>
+        <div><h4>This mower</h4><dl data-col="mower"></dl></div>
+        <div><h4>The books</h4><dl data-col="books"></dl></div>
+      </div>
+      <p class="lab-say pack-say" role="status"></p>
+    </section>
+
+    <section class="moment flip" data-clips>
+      <div>
+        <h3>A listing that only claims what's true</h3>
+        <p>“Write my listing” drafts the ad from the work log. How it runs is up to him: “starts first pull” goes in only if he taps it.</p>
+        <p>Then it names what it can't know, such as photos and dents, and leaves those to him instead of filling them in.</p>
+      </div>
+      <figure class="moment-screen"><video class="screen" src="img/throttlelog-listing.mp4?v=1" poster="img/throttlelog-listing.jpg?v=1" width="786" height="1704" muted loop playsinline preload="none" aria-label="Screen recording: Write my listing for an HR214 at $260. Tapping Starts first pull, Self-propel works and Stored indoors adds each line to the draft above the recent work, followed by a list headed Not covered here, add these yourself."></video><div class="ctrl"><button type="button" data-motion hidden aria-label="Pause clips"><i aria-hidden="true"></i></button></div></figure>
+    </section>
+
+    <section class="exhibit" aria-labelledby="bl-h">
+      <h3 id="bl-h">What an empty box means</h3>
+      <p>A blank treated as zero turns a missing price into a loss. So the app keeps these apart.</p>
+      <ul class="states plain">
+        <li><strong>Sold for $0</strong><span>A real price. Maybe it went to a neighbor.</span><em>Counts</em></li>
+        <li><strong>Sold, no price yet</strong><span>Profit is unknown, not a loss. Totals leave it out and say so.</span><em>Left out</em></li>
+        <li><strong>Marked “unknown”</strong><span>He looked and couldn’t tell. Saved as an answer of its own.</span><em>Remembered</em></li>
+        <li><strong>Left blank</strong><span>Nobody has said yet.</span><em>Still open</em></li>
+        <li><strong>Not for sale</strong><span>A keeper. It never shows up as a sale or a profit.</span><em>Left out</em></li>
+      </ul>
+    </section>
+
+    <section class="moment" data-clips>
+      <div>
+        <h3>The sold moment</h3>
+        <p>The sheet shows the profit before he confirms. Then a tilted black tag drops in and the mower drives off through red, white and blue paper, a nod to Honda's racing colors.</p>
+        <p>It holds there until he taps it away or shares the sale.</p>
+      </div>
+      <figure class="moment-screen"><video class="screen" src="img/throttlelog-sold.mp4?v=1" poster="img/throttlelog-sold.jpg?v=1" width="786" height="1704" muted loop playsinline preload="none" aria-label="Screen recording: Mark sold on an HR214 shows +$212.20 profit at $260. After confirming, a black tag reads Sold $260, paper falls, a line-drawn mower drives across and a Share this sale button appears."></video><div class="ctrl"><button type="button" data-motion hidden aria-label="Pause clips"><i aria-hidden="true"></i></button></div></figure>
+    </section>
+
+    <section class="moment flip" data-clips>
+      <div>
+        <h3>A card that keeps his secrets</h3>
+        <p>Any sale can become a picture for the group chat. By default it shows the machine and the work. Price, costs, profit and days to flip each stay off until he switches them on.</p>
+        <p>Names, places, serial numbers and notes never go on it. The preview is the exact image that gets shared, drawn on the phone, with nothing uploaded.</p>
+      </div>
+      <figure class="moment-screen"><video class="screen" src="img/throttlelog-share.mp4?v=1" poster="img/throttlelog-share.jpg?v=1" width="786" height="1704" muted loop playsinline preload="none" aria-label="Screen recording: Share this sale shows a repair recap card with the work done. Switching on Days to flip, Sale price and Profit adds a 9-day flip, $420 and +$305.75 to the card."></video><div class="ctrl"><button type="button" data-motion hidden aria-label="Pause clips"><i aria-hidden="true"></i></button></div></figure>
+    </section>
 
     <hr class="rule">
 
-    <h2>How it works</h2>
+    <h2>Under the hood</h2>
+    <p>One page and one engine, in plain JavaScript. Every money number comes from the engine, and every rule about who owns what is enforced by the database.</p>
+    <div class="figures">
+      <p><strong>254</strong>automated checks passing, from cents to security rules</p>
+      <p><strong>10</strong>kinds of machine, one record shape</p>
+      <p><strong>6</strong>currencies, one way of rounding</p>
+      <p><strong>0</strong>frameworks or build steps</p>
+    </div>
+    <div class="wf-canvas">
+<div class="canvas-bar"><span class="canvas-name"><span class="canvas-dot"></span>How a repair becomes a cost</span></div><div class="canvas-body">
+<p class="wf-label">Checking off a job</p>
+<div class="wf-lane">
+<div class="wf-node is-person"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5.2" r="2.8"/><path d="M2.8 14.5c.6-2.9 2.6-4.4 5.2-4.4s4.6 1.5 5.2 4.4"/></svg></span><span class="node-kind">Person</span></div><p class="node-title">He checks off a job</p><p class="node-detail">And says where the part came from.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-decides"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8 14.2 8 8 14.2 1.8 8z"/></svg></span><span class="node-kind">Decides</span></div><p class="node-title">The engine</p><p class="node-detail">Pack cost divided by pack size, times how many, rounded to the cent. No screen, no network, so it can be tested alone.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Checks</span></div><p class="node-title">Whose is it?</p><p class="node-detail">The database locks that one machine and refuses a cost that names a different machine or job.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-writes"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Writes</span></div><p class="node-title">Work and cost, together</p><p class="node-detail">One step. Either both are saved or neither is.</p></div>
+</div>
+<p class="wf-label">Trying the demo</p>
+<div class="wf-lane">
+<div class="wf-node is-trigger"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 1.5 3.5 9H8l-1 5.5L12.5 7H8z"/></svg></span><span class="node-kind">Trigger</span></div><p class="node-title">Someone opens /demo</p><p class="node-detail">No sign-in.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Swaps</span></div><p class="node-title">The data layer</p><p class="node-detail">The same page runs on sample machines held in memory.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-writes"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Shows</span></div><p class="node-title">The real app</p><p class="node-detail">It never connects to anyone’s records, and a reload resets it.</p></div>
+</div>
+<p class="wf-label">Backing up</p>
+<div class="wf-lane">
+<div class="wf-node is-person"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5.2" r="2.8"/><path d="M2.8 14.5c.6-2.9 2.6-4.4 5.2-4.4s4.6 1.5 5.2 4.4"/></svg></span><span class="node-kind">Person</span></div><p class="node-title">A backup is run</p><p class="node-detail">By hand, with the password typed when asked.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-reads"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="4.25"/><path d="m10.2 10.2 4 4"/></svg></span><span class="node-kind">Reads</span></div><p class="node-title">Everything, read-only</p><p class="node-detail">Records, security rules, accounts and every photo.</p></div>
+<span class="wf-link" aria-hidden="true"></span>
+<div class="wf-node is-writes"><div class="node-top"><span class="node-icon"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10.8 2.2 13.8 5.2 5.5 13.5H2.5v-3z"/></svg></span><span class="node-kind">Writes</span></div><p class="node-title">An encrypted copy</p><p class="node-detail">Then checks it against the live counts and prints pass or fail.</p></div>
+</div>
+</div></div>
+
+    <h2>The hard parts</h2>
     <div class="case-grid">
-      <p class="case-label">The lineup</p>
-      <div class="case-body"><p>The home screen leads with profit on sold mowers, with an asterisk pointing to the full books. Below it, every mower sits in a two-by-two grid led by its model number, with the two figures that matter for its status: paid and asking when it's listed, paid and jobs left when it's in the shop, profit when it's sold. A ticker under the profit rolls through recent sales, and each card shows his photo, or a hand-drawn doodle of that type of mower when there isn't one.</p></div>
-
-      <p class="case-label">A page per mower</p>
-      <div class="case-body"><p>Each mower has its numbers, status, listing and history on one page. A single button pinned at the bottom always offers the next step for where that mower is: check off the next job, mark it listed, mark it sold, share the sale.</p></div>
-
-      <p class="case-label">Work needed becomes work done</p>
-      <div class="case-body"><p>At intake he notes what it needs, from one-tap chips like "won't start" or "needs air filter." Checking an item off logs it as work, so nothing gets written down twice. Any job that replaces a part asks where the part came from: from inventory (charged at per-piece cost and taken off the shelf), bought for this job, or already on hand. Jobs can be back-dated, and their cost moves with them.</p></div>
-
-      <p class="case-label">Listing and selling</p>
-      <div class="case-body"><p>Listing records the asking price, the sites it's on and the profit at that price. Pasting a listing link detects the site and turns it into a button back to the listing. "Write my listing" drafts the description from the work log, but only claims what he taps as true, like "starts first pull," and reminds him what's left to add himself.</p></div>
-
-      <p class="case-label">Same model, remembered</p>
-      <div class="case-body"><p>He buys the same models again and again. When a model has come through before, its page says so ("2nd HRS216 of 2") and links to the others with what each made. Model numbers are normalized, so "HRX 217" and "HRX217" match.</p></div>
-
-      <p class="case-label">The books</p>
-      <div class="case-body"><p>Gross sales, minus every mower bought, every part bought and every other expense, equals net cash, by year or all time. Beside it, "still holding" shows what unsold mowers and shelf parts are worth at cost, so an early negative reads as investment, not loss.</p><p>Below the money, the questions a flipper asks after a season: profit by month, average profit and days to sell with whether each is improving, which models and which sources earn the most (each opens to its mowers), and the fixes and parts that come up again and again, so he knows what to stock before the next one.</p></div>
-
-      <p class="case-label">Records</p>
-      <div class="case-body"><p>Once there's enough history, the app crowns its own superlatives: biggest profit, best return, quickest flip, steal of a deal and longest in the shop.</p></div>
-
-      <p class="case-label">A sale worth sharing</p>
-      <div class="case-body"><p>Marking a mower sold brings up the sale price and profit, with a button that turns the flip into a card for the family group chat: the mower, the work done, the money and the days it took.</p></div>
-    </div>
-
-    <div class="shots">
-      <figure><img src="img/mower-checkoff.jpg?v=8" alt="The Check off sheet for Needs air filter: work done reads New air filter, the part comes From inventory, Air filter with 17 available at $4.25 each, quantity 1, dated today, and a Check it off button." loading="lazy"><figcaption>Every part asks where it came from</figcaption></figure>
-      <figure><img src="img/mower-books.jpg?v=8" alt="Records on a grey band, biggest profit +$615.40 and best return 411%, then The books with All time and 2026 switches: sales $3,280, mowers bought −$1,150, inventory bought −$301, other expenses −$259." loading="lazy"><figcaption>Records and the books</figcaption></figure>
-      <figure><img src="img/mower-twins.jpg?v=8" alt="A listed HRS216 page: 2nd HRS216 of 2 with a link to the first and its +$305.75 profit, purchase price $70, total in $98.25, +$281.75 if it sells at $380, an FB Marketplace listing button and Write my listing." loading="lazy"><figcaption>Same model, remembered</figcaption></figure>
-    </div>
-    <div class="shots">
-      <figure><img src="img/mower-trends.jpg?v=9" alt="The Books page: a profit-by-month bar chart with green bars for August $362, September $758 and October $995, then averages of +$352.48 profit per mower, 26 days to sell and $54 in parts and costs, each marked improving or slipping." loading="lazy"><figcaption>Trends after a season</figcaption></figure>
-      <figure><img src="img/mower-models.jpg?v=9" alt="By model: HRX217 opened to show its two mowers, one sold for +$361.95 and one in the shop, then each model with its count, average profit and average days to sell." loading="lazy"><figcaption>Which models earn their keep</figcaption></figure>
-    </div>
-    <div class="shots">
-      <figure><img src="img/mower-listing.jpg?v=8" alt="The Write my listing sheet: tap only what's true, with options like starts first pull and runs strong, a remembered line on what makes the model worth buying, closing-line options, and a live preview with a copy button." loading="lazy"><figcaption>A listing, only what's true</figcaption></figure>
-      <figure><video style="display:block;width:100%;height:auto;aspect-ratio:780/1688;object-fit:contain;background:#fff" src="img/mower-sold-moment.mp4?v=9" poster="img/mower-sold-moment.jpg?v=9" autoplay muted loop playsinline preload="metadata" aria-label="The sold moment: the page blurs, a tilted black card reading SOLD $240, HR215, +$208.20 profit drops in, red, white and blue paper falls, the doodle mower drives across the screen, and a Share this sale button appears."></video><figcaption>The sold moment</figcaption></figure>
-      <figure><img src="img/mower-share.jpg?v=8" alt="The share sheet showing a sale card for an HR215: bought Oct 8 for $25, sold for $240, the work done, the money and +$208.20 profit, with Save image and Share buttons." loading="lazy"><figcaption>A card for the group chat</figcaption></figure>
-    </div>
-
-    <hr class="rule">
-
-    <h2>How it's built</h2>
-    <p>The current production app is operated with proportionate infrastructure costs, with hosted staging planned before external invitations. The app uses plain JavaScript with a separate, testable logic engine and no build step, keeping the architecture straightforward.</p>
-    <div class="case-grid">
-      <p class="case-label">AI-assisted development</p>
-      <div class="case-body"><p>I direct product requirements, design and release decisions, using Claude Code for implementation and ChatGPT for product planning and independent technical review.</p></div>
-
-      <p class="case-label">Data model</p>
-      <div class="case-body"><p>Mowers, parts and expenses live as JSON documents in one Supabase Postgres table, keyed by collection, behind a small data layer of my own. New fields ship without database migrations, and realtime subscriptions keep two phones in sync.</p></div>
-
-      <p class="case-label">Security</p>
-      <div class="case-body"><p>Account-scoped database policies and private photo storage enforce access at the data layer. Isolation is tested in a separate staging environment.</p></div>
-
-      <p class="case-label">Sign-in</p>
-      <div class="case-body"><p>Google sign-in through Supabase Auth: one tap, no new password. If the signal drops at the shed, the app retries instead of signing him out.</p></div>
-
-      <p class="case-label">Photos</p>
-      <div class="case-body"><p>Photos are displayed with adjustable cropping so the user can frame them without having to retake them. With no photo, the model number takes its place.</p></div>
-
-      <p class="case-label">The share card</p>
-      <div class="case-body"><p>Drawn in code on a 1080 by 1350 canvas from the mower's own data, then handed to the phone's share sheet with the Web Share API, with a download as the fallback.</p></div>
-
-      <p class="case-label">Public demo</p>
-      <div class="case-body"><p>The demo uses the real application interface with a synthetic in-memory data layer, separated from private production records. It demonstrates the experience without requiring an account.</p></div>
-
-      <p class="case-label">Backups and export</p>
-      <div class="case-body"><p>Users can export their records as CSV. I also established an operational backup process covering database records and photos, with a rehearsed recovery workflow in isolated staging.</p></div>
-
-      <p class="case-label">Testing</p>
-      <div class="case-body"><p>Testing includes browser flows, automated business-logic regression tests, database isolation checks and recovery rehearsals. Application releases and production database changes are reviewed separately.</p></div>
-
-      <p class="case-label">GitHub and Vercel</p>
-      <div class="case-body"><p>Version control and hosting. Changes are reviewed through pull requests before release.</p></div>
+      <p class="case-label">Two kinds of money</p>
+      <div class="case-body"><p>Profit per machine answers “was that one worth it.” Net cash and still holding answer “is this paying for itself.” They rarely match, and both are right: one counts a part when it’s used, the other when it’s bought.</p></div>
+      <p class="case-label">Half a save</p>
+      <div class="case-body"><p>Finishing a job changes the work list and the costs. If the signal dropped between the two, the books would be wrong. Now the database does both in one step, and a retry reuses the same IDs so nothing is charged twice.</p></div>
+      <p class="case-label">A number is for life</p>
+      <div class="case-body"><p>Each machine gets a number, like Nº 09. The database hands them out, the count only goes up, and the history can’t be edited, so deleting a machine never passes its number to another.</p></div>
+      <p class="case-label">Not just mowers</p>
+      <div class="case-body"><p>A snowblower has stages, a generator can be an inverter, a chainsaw has a handle type. The form changes with the machine. Switch it after the fact and any answer that no longer fits is set aside word for word, not thrown away.</p></div>
+      <p class="case-label">12,50 is not 1250</p>
+      <div class="case-body"><p>In much of the world a comma is the decimal point. Typed amounts follow the phone’s own setting, and the field says how it read them before anything is saved.</p></div>
+      <p class="case-label">Private by row</p>
+      <div class="case-body"><p>Postgres checks the owner on every read and write. Photos sit in private storage under the same rule. The key inside the app is one that’s safe to publish.</p></div>
+      <p class="case-label">Spreadsheets run formulas</p>
+      <div class="case-body"><p>A note that starts with an equals sign can run as a formula when an export is opened. The download defuses those cells and leaves real negative numbers alone.</p></div>
     </div>
 
     <hr class="rule">
 
     <h2>Design direction</h2>
-    <p>A lawn mower, presented like a car configurator. The references are carmaker and outerwear sites, Rivian, Polestar and Rains, where calm layouts and confident type do the work and nothing decorates for its own sake.</p>
+    <p>A lawn mower, presented like a car configurator. The references are carmaker and outerwear sites, Rivian, Polestar and Rains, where calm layouts and confident type do the work.</p>
     <ul class="perspective">
-      <li><strong>Type as the hero:</strong> model numbers set large and tight, the way a carmaker sets "R1T." Garage phone photos vary, so the design never depends on them.</li>
-      <li><strong>Space and soft cards:</strong> a white page, light grey rounded cards, and a floating bar for Lineup, Parts and Books within thumb reach.</li>
-      <li><strong>One accent:</strong> amber only for the next step. Green for profit, red for a loss, black and grey for everything else, and status always carries a word, not just a color.</li>
-      <li><strong>Spec rows:</strong> thin rules and columns of figures borrowed from performance spec sheets, with digits that line up.</li>
-      <li><strong>Personality, kept:</strong> hand-drawn mower doodles stand in for missing photos, prices sit on photos as small tilted tags, tools hang on a pegboard above Parts, and a sale ends with the doodle mower driving off through red, white and blue paper, a nod to Honda racing colors.</li>
-      <li><strong>Motion with weight:</strong> screens rise into place once, sheets glide up, nothing loops, and all of it respects the phone's reduce-motion setting.</li>
+      <li><strong>Type as the hero:</strong> model numbers set large and tight, the way a carmaker sets “R1T.” Garage photos vary, so the design never depends on them.</li>
+      <li><strong>One accent:</strong> amber for the next step. Green for profit, red for a loss, and status always carries a word, not just a color.</li>
+      <li><strong>One next step:</strong> a single button at the bottom always offers what comes next for that machine: check off a job, list it, mark it sold, share it.</li>
+      <li><strong>Personality, kept:</strong> line drawings stand in for missing photos, prices hang as tilted tags, and tools sway on a pegboard above Parts.</li>
+      <li><strong>Records that earn it:</strong> with one mower, it won every record by default. Now they wait for a few sales.</li>
     </ul>
 
     <hr class="rule">
 
-    <h2>Decisions along the way</h2>
+    <h2>How it's built</h2>
+    <p>I direct the product and AI does the volume. Costs get flagged before anything is added.</p>
     <div class="case-grid">
+      <p class="case-label">Claude and Codex</p>
+      <div class="case-body"><p>Two AI tools that build and review each other’s work against a written spec and a shared handoff file. Nothing goes live without my approval.</p></div>
+      <p class="case-label">Supabase</p>
+      <div class="case-body"><p>Google sign-in, the Postgres database and private photo storage. Database changes only add, and ship separately from the app.</p></div>
+      <p class="case-label">Vercel and GitHub</p>
+      <div class="case-body"><p>Every change gets its own preview before it reaches the live app.</p></div>
       <p class="case-label">Prototype first</p>
-      <div class="case-body"><p>I validated the data model as a Claude artifact in about an hour. When the requirement became "no extra accounts to use it," I moved it to GitHub, Vercel and Supabase, still free.</p></div>
-
-      <p class="case-label">Capture cost at the moment of work</p>
-      <div class="case-body"><p>Logging the job is where the part gets charged, so costs never depend on remembering a receipt later.</p></div>
-
-      <p class="case-label">Two kinds of money</p>
-      <div class="case-body"><p>Profit per sale answers "was that one worth it." Net cash and still holding answer "is the hobby paying for itself."</p></div>
-
-      <p class="case-label">One list, not two</p>
-      <div class="case-body"><p>What a mower needs and what was done to it were separate sections, so the same job got written twice. Now the needs list is a checklist, and checking an item off is the log.</p></div>
-
-      <p class="case-label">Only claim what's true</p>
-      <div class="case-body"><p>The listing writer drafts from real data and leaves the claims to him. It names what it can't cover, like photos and honest flaws, instead of filling them in.</p></div>
-
-      <p class="case-label">Records that earn it</p>
-      <div class="case-body"><p>With one mower, it won every record by default. Records now wait for a few flips, and "steal of a deal" became the best sale-to-purchase multiple rather than the cheapest buy.</p></div>
+      <div class="case-body"><p>I proved the data model as a Claude artifact in about an hour. When “no extra accounts to use it” became a requirement, I moved it to a real stack.</p></div>
     </div>
 
-    <h2>From prototype to production</h2>
-    <p>As the product matured, I moved beyond the original prototype to a version-controlled development workflow. I use separate spaces for proprietary product strategy and technical implementation, with an emphasis on maintainability, controlled releases and continuity across AI tools. The app is in private use while I prepare for a wider release. The latest foundation work strengthens financial record handling, data recovery and release controls. Further database activation, external beta preparation and mobile distribution are separate milestones.</p>
+    <p class="textlinks"><a href="https://throttlelog.app/demo" target="_blank" rel="noopener">Try the demo</a></p>
 
-    <p class="textlinks"><a href="https://mower-ledger.vercel.app/demo" target="_blank" rel="noopener">Try the demo</a><a href="https://mower-ledger.vercel.app" target="_blank" rel="noopener">Open the live app (private, sign-in required)</a></p>
-
-    <p class="closing">The same method as the civics app and EveryOften: find the real problem under the stated one, write the rules down precisely, and test what you built against how a real person uses it.</p>
+    <p class="closing">The same method as EveryOften and the civics app: find the real problem under the stated one, write the rules down precisely, and test what you built against how a real person uses it.</p>
 
   </main>
 </div>
+<script src="showcase.js?v=1" defer></script>
+<script src="throttlelog-lab.js?v=1" defer></script>
 </body>
 </html>

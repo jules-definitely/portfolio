@@ -687,3 +687,21 @@ button.lab-day:hover{background:rgba(33,27,25,.05);}
   .figures{grid-template-columns:1fr 1fr;}
   .eras{grid-template-columns:1fr;gap:18px;}
 }
+
+/* ThrottleLog cost exhibit */
+.has-band .wf-canvas+h2{margin-top:64px;}
+.pack-cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:end;border-top:1px solid var(--line);padding-top:18px;}
+.pack-cols h4{font-weight:500;font-size:14.5px;margin-bottom:12px;}
+.pack-cols>div{align-self:start;}
+.pack-grid{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:4px;margin-bottom:12px;}
+.pack-grid i{height:18px;border-radius:3px;background:#F2B03F;border:1px solid #211B19;}
+.pack-grid i.gone{background:none;border:1px dashed #9A948B;}
+.pack-cols dl{margin:0;font-size:14.5px;font-variant-numeric:tabular-nums;}
+.pack-cols dl div{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-top:1px solid var(--line);}
+.pack-cols dt{color:var(--graphite);}
+.pack-cols dd{margin:0;}
+.pack-cols .tot dt,.pack-cols .tot dd{color:var(--app-ink);font-weight:500;}
+.exhibit .pack-say{margin:24px 0 0;max-width:34ch;min-height:3.6em;}
+.lab-rules button:disabled{opacity:.4;cursor:default;}
+.states.plain li{grid-template-columns:170px minmax(0,1fr) 96px;}
+@media (max-width:640px){.pack-cols{grid-template-columns:1fr;gap:22px;}.states.plain li{grid-template-columns:minmax(0,1fr) auto;}.states.plain li span{grid-column:1/-1;}}
